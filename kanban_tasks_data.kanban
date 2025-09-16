@@ -1,0 +1,58 @@
+{
+	"categories": [
+		{
+			"uuid": "0fe5d23c-d1eb-43af-b598-835b75ba9b6a",
+			"title": "Task",
+			"color": "acf658"
+		}
+	],
+	"stages": [
+		{
+			"uuid": "555ab383-f61e-448c-a2b9-50151d4e9a10",
+			"title": "Todo",
+			"tasks": [
+				"5a5a3547-31a3-4cb4-bbd6-5cec9d9c5de4",
+				"e55769fb-04a1-4139-b9c6-20118e9e7d99"
+			]
+		},
+		{
+			"uuid": "def58e3b-6fba-4380-a3f2-dcf5d0a2fca6",
+			"title": "Doing",
+			"tasks": []
+		},
+		{
+			"uuid": "124d5797-8f45-44cd-b671-964727af101f",
+			"title": "Done",
+			"tasks": []
+		}
+	],
+	"tasks": [
+		{
+			"uuid": "e55769fb-04a1-4139-b9c6-20118e9e7d99",
+			"title": "تغيير الايقونة",
+			"description": "",
+			"category": "0fe5d23c-d1eb-43af-b598-835b75ba9b6a",
+			"steps": []
+		},
+		{
+			"uuid": "5a5a3547-31a3-4cb4-bbd6-5cec9d9c5de4",
+			"title": "New task",
+			"description": "",
+			"category": "0fe5d23c-d1eb-43af-b598-835b75ba9b6a",
+			"steps": []
+		}
+	],
+	"layout": {
+		"columns": [
+			[
+				"555ab383-f61e-448c-a2b9-50151d4e9a10"
+			],
+			[
+				"def58e3b-6fba-4380-a3f2-dcf5d0a2fca6"
+			],
+			[
+				"124d5797-8f45-44cd-b671-964727af101f"
+			]
+		]
+	}
+}

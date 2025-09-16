@@ -1,0 +1,187 @@
+[gd_scene load_steps=8 format=3 uid="uid://b2thnrsxont6c"]
+
+[ext_resource type="FontFile" uid="uid://brv2ys4ag4yt3" path="res://Asset/Fonts/Ubuntu-Regular.ttf" id="1_bsdpe"]
+[ext_resource type="Theme" uid="uid://dfhpxxmacjg7q" path="res://Asset/Themes/NPPTheme.tres" id="1_q6hwm"]
+[ext_resource type="Texture2D" uid="uid://c6npn2tr6a04i" path="res://DEADICONS/icons8-check-16.png" id="2_jp5ed"]
+[ext_resource type="Script" uid="uid://bnieivvvq807t" path="res://script/NPPTextEdit.gd" id="2_qo2ls"]
+[ext_resource type="StyleBox" uid="uid://t8vc1eh2k27l" path="res://Asset/Themes/DialogsPopup.tres" id="4_54dis"]
+[ext_resource type="Texture2D" uid="uid://dcpv8p8vmpxle" path="res://DEADICONS/icons8-close-16.png" id="4_qo2ls"]
+[ext_resource type="PackedScene" uid="uid://bfltlytg2hhd5" path="res://scenes/file_info_dialog.tscn" id="7_54dis"]
+
+[node name="NPPTextEdit" type="CodeEdit"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+focus_mode = 1
+theme = ExtResource("1_q6hwm")
+theme_override_fonts/font = ExtResource("1_bsdpe")
+text = "
+
+
+"
+drag_and_drop_selection_enabled = false
+scroll_smooth = true
+scroll_past_end_of_file = true
+minimap_width = 90
+caret_blink = true
+caret_draw_when_editable_disabled = true
+highlight_current_line = true
+draw_tabs = true
+text_direction = 0
+gutters_draw_line_numbers = true
+indent_automatic = true
+auto_brace_completion_pairs = {
+"'": "'",
+"(": ")",
+"[": "]",
+"{": "\""
+}
+script = ExtResource("2_qo2ls")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_constants/separation = 16
+
+[node name="GoToLineDialog" type="PanelContainer" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+visible = false
+clip_contents = true
+custom_minimum_size = Vector2(135, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_styles/panel = ExtResource("4_54dis")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer/GoToLineDialog"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="GoToLabel" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer/GoToLineDialog/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Go To Line..."
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer/GoToLineDialog/VBoxContainer"]
+layout_mode = 2
+
+[node name="GoToLineEdit" type="LineEdit" parent="MarginContainer/VBoxContainer/HBoxContainer/GoToLineDialog/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "Line Number."
+expand_to_text_length = true
+context_menu_enabled = false
+emoji_menu_enabled = false
+virtual_keyboard_type = 2
+drag_and_drop_selection_enabled = false
+select_all_on_focus = true
+
+[node name="SubmitBtn" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/GoToLineDialog/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(22, 22)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+icon = ExtResource("2_jp5ed")
+
+[node name="CancelBtn" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/GoToLineDialog/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(22, 22)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+icon = ExtResource("4_qo2ls")
+
+[node name="RenameDialog" type="PanelContainer" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+visible = false
+clip_contents = true
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_styles/panel = ExtResource("4_54dis")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer/RenameDialog"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="RenameLabel" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer/RenameDialog/VBoxContainer"]
+layout_mode = 2
+text = "Rename Tab..."
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer/RenameDialog/VBoxContainer"]
+layout_mode = 2
+
+[node name="RenameLineEdit" type="LineEdit" parent="MarginContainer/VBoxContainer/HBoxContainer/RenameDialog/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "Tab Title"
+expand_to_text_length = true
+context_menu_enabled = false
+emoji_menu_enabled = false
+virtual_keyboard_type = 2
+drag_and_drop_selection_enabled = false
+
+[node name="SubmitNewNameBtn" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/RenameDialog/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(22, 22)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+icon = ExtResource("2_jp5ed")
+
+[node name="CancelNamingBtn" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/RenameDialog/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(22, 22)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+icon = ExtResource("4_qo2ls")
+
+[node name="FileInfoDialog" parent="MarginContainer/VBoxContainer" instance=ExtResource("7_54dis")]
+unique_name_in_owner = true
+visible = false
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+
+[connection signal="focus_entered" from="." to="." method="_on_focus_entered"]
+[connection signal="focus_exited" from="." to="." method="_on_focus_exited"]
+[connection signal="visibility_changed" from="MarginContainer/VBoxContainer/HBoxContainer/GoToLineDialog" to="." method="_on_go_to_line_dialog_visibility_changed"]
+[connection signal="text_submitted" from="MarginContainer/VBoxContainer/HBoxContainer/GoToLineDialog/VBoxContainer/HBoxContainer/GoToLineEdit" to="." method="_on_go_to_line_edit_text_submitted"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/GoToLineDialog/VBoxContainer/HBoxContainer/SubmitBtn" to="." method="_on_submit_btn_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/GoToLineDialog/VBoxContainer/HBoxContainer/CancelBtn" to="." method="_on_cancel_btn_pressed"]
+[connection signal="visibility_changed" from="MarginContainer/VBoxContainer/HBoxContainer/RenameDialog" to="." method="_on_rename_dialog_visibility_changed"]
+[connection signal="text_submitted" from="MarginContainer/VBoxContainer/HBoxContainer/RenameDialog/VBoxContainer/HBoxContainer/RenameLineEdit" to="." method="_on_rename_line_edit_text_submitted"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/RenameDialog/VBoxContainer/HBoxContainer/SubmitNewNameBtn" to="." method="_on_submit_new_name_btn_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/RenameDialog/VBoxContainer/HBoxContainer/CancelNamingBtn" to="." method="_on_cancel_btn_pressed"]

@@ -1,0 +1,41 @@
+[gd_scene load_steps=3 format=3 uid="uid://b1j5246x0axur"]
+
+[ext_resource type="Script" uid="uid://cjfmnde7ngrvw" path="res://Scripts/button_bar.gd" id="1_fxnsv"]
+[ext_resource type="Texture2D" uid="uid://evopjw54gypf" path="res://DEADICONS/icons8-change-24.png" id="2_5vseh"]
+
+[node name="ButtonBar" type="Button"]
+custom_minimum_size = Vector2(60, 80)
+offset_right = 50.0
+offset_bottom = 70.0
+flat = true
+script = ExtResource("1_fxnsv")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 3
+theme_override_constants/margin_top = 3
+theme_override_constants/margin_right = 3
+theme_override_constants/margin_bottom = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(36, 36)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+texture = ExtResource("2_5vseh")
+expand_mode = 5
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "sadasdsad"
+horizontal_alignment = 1
+vertical_alignment = 1

@@ -1,0 +1,212 @@
+[gd_scene load_steps=8 format=3 uid="uid://bwp12gjfn1xf5"]
+
+[ext_resource type="Script" uid="uid://cc6r86hfh2pgh" path="res://DEADSCRIPTS/find_dialog.gd" id="1_4sqib"]
+[ext_resource type="Texture2D" uid="uid://evopjw54gypf" path="res://DEADICONS/icons8-change-24.png" id="2_ardlx"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eu8q5"]
+bg_color = Color(0.216146, 0.216146, 0.216146, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.289063, 0.289063, 0.289063, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+shadow_color = Color(0, 0, 0, 0.184314)
+shadow_size = 6
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_eu8q5"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vr8fe"]
+content_margin_left = 4.0
+content_margin_right = 4.0
+bg_color = Color(0.289063, 0.289063, 0.289063, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_vr8fe"]
+color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vr8fe"]
+
+[node name="FindDialog" type="PanelContainer"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -174.0
+offset_top = -32.5
+offset_right = 174.0
+offset_bottom = 32.5
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_eu8q5")
+script = ExtResource("1_4sqib")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+modulate = Color(0.989583, 0.989583, 0.989583, 1)
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_constants/margin_left = 2
+theme_override_constants/margin_top = 1
+theme_override_constants/margin_right = 2
+theme_override_constants/margin_bottom = 1
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_constants/separation = 4
+
+[node name="ShowRepBar" type="Button" parent="MarginContainer/HBoxContainer2"]
+unique_name_in_owner = true
+self_modulate = Color(0.890625, 0.890625, 0.890625, 1)
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+toggle_mode = true
+icon = ExtResource("2_ardlx")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="dialog" type="VBoxContainer" parent="MarginContainer/HBoxContainer2"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+
+[node name="FindBar" type="HBoxContainer" parent="MarginContainer/HBoxContainer2/dialog"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="FindInput" type="LineEdit" parent="MarginContainer/HBoxContainer2/dialog/FindBar"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_styles/focus = SubResource("StyleBoxEmpty_eu8q5")
+theme_override_styles/normal = SubResource("StyleBoxFlat_vr8fe")
+placeholder_text = "Search..."
+context_menu_enabled = false
+clear_button_enabled = true
+drag_and_drop_selection_enabled = false
+select_all_on_focus = true
+caret_blink = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/HBoxContainer2/dialog/FindBar"]
+layout_mode = 2
+theme_override_constants/separation = 3
+alignment = 2
+
+[node name="ResultLabel" type="Label" parent="MarginContainer/HBoxContainer2/dialog/FindBar/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 2
+text = "No match"
+vertical_alignment = 1
+
+[node name="VSeparator3" type="VSeparator" parent="MarginContainer/HBoxContainer2/dialog/FindBar/HBoxContainer"]
+visible = false
+custom_minimum_size = Vector2(0, 14)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 4
+
+[node name="FindNext" type="Button" parent="MarginContainer/HBoxContainer2/dialog/FindBar/HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(26, 26)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "Next"
+icon_alignment = 1
+expand_icon = true
+
+[node name="FindPrevious" type="Button" parent="MarginContainer/HBoxContainer2/dialog/FindBar/HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(26, 26)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "Prev"
+icon_alignment = 1
+expand_icon = true
+
+[node name="CaseSensitive" type="CheckButton" parent="MarginContainer/HBoxContainer2/dialog/FindBar/HBoxContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+text = "Case sensitive"
+
+[node name="WholeWords" type="CheckButton" parent="MarginContainer/HBoxContainer2/dialog/FindBar/HBoxContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+text = "Whole words"
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/HBoxContainer2/dialog"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 1
+theme_override_styles/separator = SubResource("StyleBoxLine_vr8fe")
+
+[node name="ReplaceBar" type="HBoxContainer" parent="MarginContainer/HBoxContainer2/dialog"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="ReplaceInput" type="LineEdit" parent="MarginContainer/HBoxContainer2/dialog/ReplaceBar"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_styles/focus = SubResource("StyleBoxEmpty_vr8fe")
+theme_override_styles/normal = SubResource("StyleBoxFlat_vr8fe")
+placeholder_text = "Replace..."
+context_menu_enabled = false
+clear_button_enabled = true
+drag_and_drop_selection_enabled = false
+select_all_on_focus = true
+caret_blink = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/HBoxContainer2/dialog/ReplaceBar"]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 3
+alignment = 2
+
+[node name="Replace" type="Button" parent="MarginContainer/HBoxContainer2/dialog/ReplaceBar/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Replace
+"
+
+[node name="ReplaceAll" type="Button" parent="MarginContainer/HBoxContainer2/dialog/ReplaceBar/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Replace All"
+
+[node name="Regex" type="CheckButton" parent="MarginContainer/HBoxContainer2/dialog/ReplaceBar/HBoxContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+text = "regex"
+
+[node name="SelectionOnly" type="CheckButton" parent="MarginContainer/HBoxContainer2/dialog/ReplaceBar/HBoxContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+text = "selection only"
+
+[connection signal="toggled" from="MarginContainer/HBoxContainer2/ShowRepBar" to="." method="_on_show_rep_bar_toggled"]
+[connection signal="pressed" from="MarginContainer/HBoxContainer2/dialog/FindBar/HBoxContainer/FindNext" to="." method="_on_find_next_pressed"]
+[connection signal="pressed" from="MarginContainer/HBoxContainer2/dialog/ReplaceBar/HBoxContainer/Replace" to="." method="_on_replace_pressed"]

@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://bireq3hmyksrn"]
+
+[ext_resource type="Theme" uid="uid://nwgq3bpisyvf" path="res://Asset/Resorce/Themes/TabbarAdvanceTheme.tres" id="1_7dfkg"]
+[ext_resource type="Script" uid="uid://dmk8hmja2ix5n" path="res://Scripts/tabbar_advence.gd" id="1_dt2n3"]
+
+[node name="TabbarAdvence" type="FlowContainer"]
+custom_minimum_size = Vector2(0, 26)
+theme = ExtResource("1_7dfkg")
+script = ExtResource("1_dt2n3")

@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3 uid="uid://dc8jdu6ytp48a"]
+
+[ext_resource type="Script" uid="uid://crghrg0h8hfqr" path="res://Scripts/save_file_dialog.gd" id="1_kcwje"]
+
+[node name="SaveFileDialog" type="FileDialog"]
+auto_translate_mode = 1
+initial_position = 2
+size = Vector2i(700, 600)
+min_size = Vector2i(300, 250)
+max_size = Vector2i(3333, 3333)
+access = 2
+option_count = 1
+use_native_dialog = true
+script = ExtResource("1_kcwje")

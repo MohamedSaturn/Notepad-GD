@@ -1,0 +1,26 @@
+[gd_scene load_steps=4 format=3 uid="uid://cw5qoqmvwdqag"]
+
+[ext_resource type="ButtonGroup" uid="uid://bywoas58bfrck" path="res://Asset/SettingsListGroup.tres" id="1_i5c10"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_npdb6"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i6mvd"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.17, 0.17, 0.17, 1)
+corner_radius_top_left = 7
+corner_radius_top_right = 7
+corner_radius_bottom_right = 7
+corner_radius_bottom_left = 7
+
+[node name="ThemeBtn" type="Button"]
+custom_minimum_size = Vector2(125, 25)
+theme_override_styles/focus = SubResource("StyleBoxEmpty_npdb6")
+theme_override_styles/hover = SubResource("StyleBoxFlat_i6mvd")
+theme_override_styles/normal = SubResource("StyleBoxFlat_i6mvd")
+toggle_mode = true
+button_pressed = true
+button_group = ExtResource("1_i5c10")
+text = "Theme"

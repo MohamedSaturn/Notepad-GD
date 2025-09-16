@@ -1,0 +1,7 @@
+[gd_resource type="LabelSettings" load_steps=2 format=3 uid="uid://nlikah8ke71s"]
+
+[ext_resource type="FontFile" uid="uid://bjiudfylpjk6p" path="res://Asset/Fonts/Ubuntu-Bold.ttf" id="1_tvo22"]
+
+[resource]
+font = ExtResource("1_tvo22")
+font_size = 13

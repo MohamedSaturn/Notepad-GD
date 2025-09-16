@@ -1,0 +1,38 @@
+[gd_resource type="Theme" load_steps=7 format=3 uid="uid://nwgq3bpisyvf"]
+
+[ext_resource type="StyleBox" uid="uid://bqy73d8yecn8v" path="res://Asset/Resorce/ThemesStyleBox/HoverCurrAdvBar.tres" id="1_bueq0"]
+[ext_resource type="StyleBox" uid="uid://8ovf0wm1i40x" path="res://Asset/Resorce/ThemesStyleBox/CurrAdvTab.tres" id="2_n8782"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bueq0"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tpwai"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bkky3"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.15, 0.15, 0.15, 1)
+corner_radius_top_left = 7
+corner_radius_top_right = 7
+corner_radius_bottom_right = 7
+corner_radius_bottom_left = 7
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wpat3"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.11, 0.11, 0.11, 1)
+corner_radius_top_left = 7
+corner_radius_top_right = 7
+corner_radius_bottom_right = 7
+corner_radius_bottom_left = 7
+
+[resource]
+Button/styles/disabled = SubResource("StyleBoxEmpty_bueq0")
+Button/styles/focus = SubResource("StyleBoxEmpty_tpwai")
+Button/styles/hover = SubResource("StyleBoxFlat_bkky3")
+Button/styles/hover_pressed = ExtResource("1_bueq0")
+Button/styles/normal = SubResource("StyleBoxFlat_wpat3")
+Button/styles/pressed = ExtResource("2_n8782")

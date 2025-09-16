@@ -1,0 +1,19 @@
+[gd_scene load_steps=2 format=3 uid="uid://c31au2savfray"]
+
+[ext_resource type="Texture2D" uid="uid://bl26n2tm2sbma" path="res://DEADICONS/icons8-clear-13.png" id="1_qvpbl"]
+
+[node name="rename" type="LineEdit"]
+z_index = 890
+custom_minimum_size = Vector2(110, 24)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_icons/clear = ExtResource("1_qvpbl")
+placeholder_text = "Tab name"
+max_length = 20
+clear_button_enabled = true
+caret_blink = true

@@ -1,0 +1,89 @@
+[gd_scene load_steps=3 format=3 uid="uid://pyoqu2c7hll4"]
+
+[ext_resource type="Script" uid="uid://bucxo6sfvfxup" path="res://Scripts/about_the_app.gd" id="1_4y3w2"]
+[ext_resource type="Texture2D" uid="uid://dk7c4lwll047e" path="res://Asset/Icons/My Notepad Icon 5.png" id="1_sy3r2"]
+
+[node name="AboutTheApp" type="VBoxContainer"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -175.0
+offset_top = -69.0
+offset_right = 175.0
+offset_bottom = 69.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_4y3w2")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer"]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+texture = ExtResource("1_sy3r2")
+expand_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 2
+
+[node name="AppNameLabel" type="Label" parent="HBoxContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="LinkButton" type="LinkButton" parent="HBoxContainer/VBoxContainer"]
+layout_mode = 2
+text = "Itch.io page"
+uri = "https://xd7moodyy.itch.io/my-notepad"
+
+[node name="LinkButton2" type="LinkButton" parent="HBoxContainer/VBoxContainer"]
+layout_mode = 2
+text = "Github page"
+uri = "https://xd7moodyy.itch.io/my-notepad"
+
+[node name="VSeparator4" type="HSeparator" parent="."]
+custom_minimum_size = Vector2(18, 0)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 3
+
+[node name="RichTextLabel" type="RichTextLabel" parent="."]
+custom_minimum_size = Vector2(350, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 2
+focus_mode = 2
+bbcode_enabled = true
+text = "‎[code][b]Notepad Pro[/b] is a free and open source inspired by [url={https://notepad-plus-plus.org/}]Notepad++[/url] and [url=https://apps.microsoft.com/detail/9msmlrh6lzf3?hl=ar-SA&gl=SA]Windows Notepad[/url] by [b]MHMD [/b]aka Muhammed Using [url=https://godotengine.org/]Godot engine[/url]"
+fit_content = true
+autowrap_mode = 2
+selection_enabled = true
+
+[node name="Label" type="Label" parent="."]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_colors/font_color = Color(0.515625, 0.515625, 0.515625, 1)
+text = "Build Time: "
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="."]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="HistoricalBuildTime" type="Label" parent="HBoxContainer2"]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.515625, 0.515625, 0.515625, 1)
+text = "build time: Saturday, Dec 14 2024, 13:31 UTC ,Algeria-algiers"

@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://5gc603ha8f6t"]
+
+[ext_resource type="ButtonGroup" uid="uid://i8vg2y0q46rt" path="res://Asset/Resorce/ButtonGroup/SettingsTabs.tres" id="1_e7jj7"]
+
+[node name="TabSettings" type="Button"]
+size_flags_horizontal = 3
+toggle_mode = true
+button_group = ExtResource("1_e7jj7")
+text = "General"

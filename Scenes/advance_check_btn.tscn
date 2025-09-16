@@ -1,0 +1,60 @@
+[gd_scene load_steps=5 format=3 uid="uid://lrvvxw2vx81j"]
+
+[ext_resource type="Theme" uid="uid://dfhpxxmacjg7q" path="res://Asset/Resorce/Themes/NPPTheme.tres" id="1_u4xr6"]
+[ext_resource type="Script" uid="uid://be0rxa07yk88e" path="res://Scripts/advance_check_btn.gd" id="2_dgo8a"]
+[ext_resource type="Texture2D" uid="uid://cu1sijqa8f3wu" path="res://Asset/Icons/check (1).png" id="3_ltfme"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2a0vh"]
+content_margin_left = 2.0
+content_margin_top = 2.0
+content_margin_right = 2.0
+content_margin_bottom = 2.0
+
+[node name="AdvanceCheckBtn" type="PanelContainer"]
+custom_minimum_size = Vector2(0, 30)
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 20.0
+grow_horizontal = 2
+theme = ExtResource("1_u4xr6")
+theme_override_styles/panel = SubResource("StyleBoxEmpty_2a0vh")
+script = ExtResource("2_dgo8a")
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "My test is hereaasdasdsaddsadsadasdsadasdasdasdasdasdas"
+vertical_alignment = 1
+text_overrun_behavior = 1
+
+[node name="Button" type="Button" parent="HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+toggle_mode = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer2/Button"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+
+[node name="PanelContainer" type="PanelContainer" parent="HBoxContainer2/Button/HBoxContainer"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer2/Button/HBoxContainer/PanelContainer"]
+layout_mode = 2
+texture = ExtResource("3_ltfme")
+
+[node name="Label" type="Label" parent="HBoxContainer2/Button/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text_overrun_behavior = 1

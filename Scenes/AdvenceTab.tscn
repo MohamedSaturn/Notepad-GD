@@ -1,0 +1,86 @@
+[gd_scene load_steps=8 format=3 uid="uid://wsxvmbano1gn"]
+
+[ext_resource type="Script" uid="uid://7kx361m05xri" path="res://Scripts/tabbar_button.gd" id="1_2l7ya"]
+[ext_resource type="Theme" uid="uid://nwgq3bpisyvf" path="res://Asset/Resorce/Themes/TabbarAdvanceTheme.tres" id="1_r7e3i"]
+[ext_resource type="StyleBox" uid="uid://hkv37v0hquu4" path="res://Asset/Resorce/ThemesStyleBox/HighlightCloseButton.tres" id="4_ewx0l"]
+[ext_resource type="ButtonGroup" uid="uid://5mv1w0tyerld" path="res://Asset/Resorce/ButtonGroup/TabbarAdvBtnGroup.tres" id="4_iy6h7"]
+[ext_resource type="Texture2D" uid="uid://do47ai7nog0tw" path="res://Asset/Icons/x.png" id="5_ep3b2"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_n7sp0"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_r7e3i"]
+
+[node name="ButtonPanel" type="PanelContainer"]
+custom_minimum_size = Vector2(50, 26)
+offset_right = 216.0
+offset_bottom = 27.0
+size_flags_horizontal = 0
+mouse_default_cursor_shape = 2
+theme = ExtResource("1_r7e3i")
+theme_override_styles/panel = SubResource("StyleBoxEmpty_n7sp0")
+script = ExtResource("1_2l7ya")
+
+[node name="TabbarButtonAdv" type="Button" parent="."]
+layout_mode = 2
+mouse_filter = 1
+mouse_default_cursor_shape = 2
+toggle_mode = true
+button_group = ExtResource("4_iy6h7")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 4
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 5
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/HBoxContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+vertical_alignment = 1
+
+[node name="CloseButtonPanel" type="PanelContainer" parent="MarginContainer/HBoxContainer"]
+unique_name_in_owner = true
+self_modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 2
+theme_override_styles/panel = ExtResource("4_ewx0l")
+
+[node name="CloseTabBtn" type="TextureRect" parent="MarginContainer/HBoxContainer/CloseButtonPanel"]
+custom_minimum_size = Vector2(14, 14)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+texture = ExtResource("5_ep3b2")
+expand_mode = 1
+
+[node name="NeverShowCloseBtn" type="PanelContainer" parent="MarginContainer/HBoxContainer"]
+visible = false
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_r7e3i")
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
+[connection signal="gui_input" from="TabbarButtonAdv" to="." method="_on_tabbar_button_adv_gui_input"]
+[connection signal="mouse_entered" from="TabbarButtonAdv" to="." method="_on_tabbar_button_adv_mouse_entered"]
+[connection signal="mouse_exited" from="TabbarButtonAdv" to="." method="_on_tabbar_button_adv_mouse_exited"]
+[connection signal="pressed" from="TabbarButtonAdv" to="." method="_on_tabbar_button_adv_pressed"]
+[connection signal="gui_input" from="MarginContainer/HBoxContainer/CloseButtonPanel/CloseTabBtn" to="." method="_on_close_tab_btn_gui_input"]
+[connection signal="mouse_entered" from="MarginContainer/HBoxContainer/CloseButtonPanel/CloseTabBtn" to="." method="_on_close_tab_btn_mouse_entered"]
+[connection signal="mouse_exited" from="MarginContainer/HBoxContainer/CloseButtonPanel/CloseTabBtn" to="." method="_on_close_tab_btn_mouse_exited"]

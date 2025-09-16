@@ -1,0 +1,2164 @@
+[gd_scene load_steps=107 format=3 uid="uid://dfj7kra0vwh0u"]
+
+[ext_resource type="Script" uid="uid://dgwi8enpj4a6w" path="res://Scripts/sceen_1.gd" id="1_lyu4d"]
+[ext_resource type="Theme" uid="uid://dfhpxxmacjg7q" path="res://Asset/Resorce/Themes/NPPTheme.tres" id="1_psboa"]
+[ext_resource type="Script" uid="uid://bbgod8e7r15h4" path="res://Scripts/Shortcuts.gd" id="3_qnex0"]
+[ext_resource type="Script" uid="uid://b21ai3m8s166l" path="res://DEADSCRIPTS/md.gd" id="3_qsoki"]
+[ext_resource type="Script" uid="uid://dn61lawb0td1i" path="res://Scripts/theme_admin.gd" id="3_ssao7"]
+[ext_resource type="Script" uid="uid://blqy51ukjuwtq" path="res://Scripts/save_admin.gd" id="4_c1sc0"]
+[ext_resource type="Script" uid="uid://cq0m5nioakurk" path="res://Scripts/notifications_manager.gd" id="4_drhhh"]
+[ext_resource type="Texture2D" uid="uid://ckno6a682eust" path="res://DEADICONS/icons8-add-24.png" id="4_g5lgf"]
+[ext_resource type="LabelSettings" uid="uid://nlikah8ke71s" path="res://Asset/Resorce/LabelTitleSettings.tres" id="4_goswr"]
+[ext_resource type="PackedScene" uid="uid://b2thnrsxont6c" path="res://Scenes/NPPTextEdit.tscn" id="5_400s5"]
+[ext_resource type="Theme" uid="uid://nwgq3bpisyvf" path="res://Asset/Resorce/Themes/TabbarAdvanceTheme.tres" id="5_v6bur"]
+[ext_resource type="PackedScene" uid="uid://dc8jdu6ytp48a" path="res://Scenes/save_file_dialog.tscn" id="5_y65kr"]
+[ext_resource type="ButtonGroup" uid="uid://bme04s1lu7aat" path="res://Asset/Resorce/ButtonGroup/ShowCloseBtnGroup.tres" id="6_pa4rj"]
+[ext_resource type="ButtonGroup" uid="uid://i8vg2y0q46rt" path="res://Asset/Resorce/ButtonGroup/SettingsTabs.tres" id="6_v6bur"]
+[ext_resource type="StyleBox" uid="uid://cxnu0kf0q3alj" path="res://Asset/Resorce/ThemesStyleBox/NotificationsBackground.tres" id="8_pqek2"]
+[ext_resource type="StyleBox" uid="uid://dsll6y2xxiome" path="res://Asset/Resorce/ThemesStyleBox/NotificationsFill.tres" id="9_m8p0e"]
+[ext_resource type="StyleBox" uid="uid://cpkeod408aely" path="res://Asset/Resorce/ThemesStyleBox/PreviewStyleBox.tres" id="10_aqb72"]
+[ext_resource type="Script" uid="uid://bi586um3pvyew" path="res://Scripts/tab_popup.gd" id="10_g3dqg"]
+[ext_resource type="StyleBox" uid="uid://dbj1e25dj5h6t" path="res://Asset/Resorce/ThemesStyleBox/SettingsPanel.tres" id="10_qieth"]
+[ext_resource type="Texture2D" uid="uid://dt58bdjjb41y0" path="res://DEADICONS/icons8-font-24 (1).png" id="11_34wh4"]
+[ext_resource type="StyleBox" uid="uid://b5tvo3erfie1v" path="res://Asset/Resorce/ThemesStyleBox/Focus.tres" id="11_c1sc0"]
+[ext_resource type="StyleBox" uid="uid://hkv37v0hquu4" path="res://Asset/Resorce/ThemesStyleBox/HighlightCloseButton.tres" id="11_pqek2"]
+[ext_resource type="Texture2D" uid="uid://dohvvxh7bns5h" path="res://DEADICONS/icons8-save-as-24.png" id="12_frtbm"]
+[ext_resource type="Script" uid="uid://1jpjsiy8gwpm" path="res://Scripts/side_bar.gd" id="12_sum6y"]
+[ext_resource type="PackedScene" uid="uid://pyoqu2c7hll4" path="res://Scenes/about_the_app.tscn" id="12_xoyal"]
+[ext_resource type="Texture2D" uid="uid://d23fsqw0v35qw" path="res://DEADICONS/icons8-duplicate-24.png" id="14_4r4cf"]
+[ext_resource type="Texture2D" uid="uid://djc0a5wqo5h3r" path="res://DEADICONS/icons8-erase-24.png" id="14_6odnq"]
+[ext_resource type="Texture2D" uid="uid://dc43thdhy75ll" path="res://Asset/Icons/plus.png" id="14_etbxo"]
+[ext_resource type="Texture2D" uid="uid://gwqvumisk4hw" path="res://DEADICONS/icons8-schedule-24.png" id="15_ajmt8"]
+[ext_resource type="FontFile" uid="uid://bjiudfylpjk6p" path="res://Asset/Fonts/Ubuntu-Bold.ttf" id="15_xbnmn"]
+[ext_resource type="Texture2D" uid="uid://3lmg4ibnvd62" path="res://DEADICONS/icons8-copy-24.png" id="17_fvjvm"]
+[ext_resource type="ButtonGroup" uid="uid://2kxasspm15rh" path="res://Asset/Resorce/ButtonGroup/NotificationsPopup.tres" id="17_qieth"]
+[ext_resource type="Script" uid="uid://cdwj7e3ejy67i" path="res://DEADSCRIPTS/fontdialog.gd" id="20_h7hrv"]
+[ext_resource type="Texture2D" uid="uid://bxqlvds76xjb4" path="res://DEADICONS/icons8-save-all-24.png" id="20_skrdp"]
+[ext_resource type="Texture2D" uid="uid://d0timcmn8j2c3" path="res://Asset/Icons/zoom-in (1).png" id="22_6kxrk"]
+[ext_resource type="Texture2D" uid="uid://c3aswtdqj14f6" path="res://Asset/Icons/zoom-out (1).png" id="23_etbxo"]
+[ext_resource type="Texture2D" uid="uid://bxef5kvnqry0h" path="res://Asset/Icons/folder-open.png" id="25_etbxo"]
+[ext_resource type="Texture2D" uid="uid://bqkgtqhqkucjx" path="res://Asset/Icons/file-plus.png" id="25_s3gi0"]
+[ext_resource type="Texture2D" uid="uid://lwmslx1nvoi0" path="res://Asset/Icons/save.png" id="26_etbxo"]
+[ext_resource type="Texture2D" uid="uid://ctajheywkr80x" path="res://DEADICONS/icons8-find-and-replace-24.png" id="26_h7q15"]
+[ext_resource type="Texture2D" uid="uid://dicv5bksxw1rh" path="res://Asset/Icons/square-x.png" id="26_s3gi0"]
+[ext_resource type="Texture2D" uid="uid://dap2tu58xec38" path="res://Asset/Icons/copy-x.png" id="27_npdb6"]
+[ext_resource type="Texture2D" uid="uid://bb8bve8du137k" path="res://DEADICONS/icons8-remove-24.png" id="28_as0m8"]
+[ext_resource type="Texture2D" uid="uid://dyl7wt3gbpk6x" path="res://Asset/Icons/square.png" id="29_5ifis"]
+[ext_resource type="Script" uid="uid://bjxojqprt5enx" path="res://Scripts/down_bar.gd" id="29_f37by"]
+[ext_resource type="Texture2D" uid="uid://g4eyrcpvm43g" path="res://Asset/Icons/chevron-down.png" id="30_0nfjd"]
+[ext_resource type="Texture2D" uid="uid://06tsct6cbabd" path="res://DEADICONS/icons8-add-15.png" id="31_m27yg"]
+[ext_resource type="Script" uid="uid://bk60ddky5w6xp" path="res://Scripts/tabs_list_btn.gd" id="31_ssao7"]
+[ext_resource type="Texture2D" uid="uid://bcx78gmse1ttp" path="res://DEADICONS/icons8-list-24.png" id="33_tjqj4"]
+[ext_resource type="Texture2D" uid="uid://bv7sl3o521x2c" path="res://DEADICONS/icons8-drag-list-down-24.png" id="33_yxcfq"]
+[ext_resource type="Texture2D" uid="uid://b0fifmjrevvjb" path="res://Asset/Icons/undo-2.png" id="34_s3gi0"]
+[ext_resource type="Texture2D" uid="uid://buohu0h4smnor" path="res://Asset/Icons/redo-2.png" id="35_npdb6"]
+[ext_resource type="Texture2D" uid="uid://drih4mhup82rn" path="res://Asset/Icons/scissors.png" id="35_s3gi0"]
+[ext_resource type="Texture2D" uid="uid://5rpxi7omn5i" path="res://Asset/Icons/copy.png" id="36_npdb6"]
+[ext_resource type="Script" uid="uid://cl201hls7258d" path="res://Scripts/tab_container.gd" id="37_gj637"]
+[ext_resource type="Texture2D" uid="uid://s5qb648v857v" path="res://Asset/Icons/clipboard.png" id="37_oyw82"]
+[ext_resource type="Texture2D" uid="uid://dsjgtbxp11sf8" path="res://Asset/Icons/pen-line (1).png" id="37_s3gi0"]
+[ext_resource type="Script" uid="uid://5nvv8p6402wa" path="res://addons/idle_energy_saver/idle_energy_saver.gd" id="37_syh6k"]
+[ext_resource type="Texture2D" uid="uid://c1giwcqyw4x6d" path="res://Asset/Icons/square-pen (1).png" id="38_npdb6"]
+[ext_resource type="PackedScene" uid="uid://bireq3hmyksrn" path="res://Scenes/tabbar_advence.tscn" id="38_s3gi0"]
+[ext_resource type="Texture2D" uid="uid://w56w682be3fc" path="res://DEADICONS/icons8-menu-24.png" id="39_nfxfj"]
+[ext_resource type="Texture2D" uid="uid://dekgja601whte" path="res://Asset/Icons/settings.png" id="41_7wqxj"]
+[ext_resource type="Texture2D" uid="uid://vpyupw4f4iad" path="res://Asset/Icons/info.png" id="42_2enpq"]
+[ext_resource type="Texture2D" uid="uid://bpb52rr3ff6bo" path="res://Asset/Icons/fullscreen.png" id="42_goswr"]
+[ext_resource type="Texture2D" uid="uid://cmy6g2ktx3i40" path="res://DEADICONS/icons8-reset-24.png" id="42_kok3r"]
+[ext_resource type="Script" uid="uid://n7i14amlextn" path="res://Scripts/settings.gd" id="45_s3gi0"]
+[ext_resource type="Script" uid="uid://bjayytxiou5ys" path="res://Scripts/notifications_box.gd" id="47_g7orv"]
+[ext_resource type="PackedScene" uid="uid://im6dwpmklw0q" path="res://Scenes/preview.tscn" id="48_0nfjd"]
+[ext_resource type="Texture2D" uid="uid://dyf3nxsf2picm" path="res://Asset/Icons/folder-up.png" id="56_y65kr"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xoyal"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.1, 0.1, 0.1, 1)
+border_color = Color(0.11, 0.11, 0.11, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c1sc0"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.11, 0.11, 0.11, 1)
+border_color = Color(0.11, 0.11, 0.11, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="Theme" id="Theme_y65kr"]
+Button/styles/hover_pressed_mirrored = SubResource("StyleBoxFlat_xoyal")
+Button/styles/normal = SubResource("StyleBoxFlat_c1sc0")
+
+[sub_resource type="Theme" id="Theme_pqek2"]
+PanelContainer/styles/panel = ExtResource("10_qieth")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_g7orv"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y65kr"]
+content_margin_left = 6.0
+content_margin_right = 6.0
+bg_color = Color(0.13, 0.13, 0.13, 1)
+border_color = Color(0.152941, 0.152941, 0.152941, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_05g7a"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_oyw82"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_s3gi0"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4jiic"]
+content_margin_left = 3.0
+content_margin_top = 3.0
+content_margin_right = 3.0
+content_margin_bottom = 3.0
+bg_color = Color(0.66, 0.66, 0.66, 0.196078)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ihnqg"]
+content_margin_left = 3.0
+content_margin_top = 3.0
+content_margin_right = 3.0
+content_margin_bottom = 3.0
+bg_color = Color(0.66, 0.66, 0.66, 0.419608)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7wqxj"]
+content_margin_left = 3.0
+content_margin_top = 3.0
+content_margin_right = 3.0
+content_margin_bottom = 3.0
+
+[sub_resource type="InputEventKey" id="InputEventKey_1kuyf"]
+device = -1
+shift_pressed = true
+keycode = 4194332
+
+[sub_resource type="Shortcut" id="Shortcut_fdfnw"]
+events = [SubResource("InputEventKey_1kuyf")]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_c1sc0"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_y65kr"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xooj8"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wjdvn"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ome2n"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_oe8oa"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_drhhh"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qieth"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pqek2"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_m8p0e"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pa4rj"]
+
+[sub_resource type="InputEventMouseButton" id="InputEventMouseButton_hlmgk"]
+ctrl_pressed = true
+button_mask = 8
+position = Vector2(85, 3)
+global_position = Vector2(92, 39)
+button_index = 4
+pressed = true
+
+[sub_resource type="Shortcut" id="Shortcut_j7cxx"]
+events = [SubResource("InputEventMouseButton_hlmgk")]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_aqb72"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_b7yuq"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g7orv"]
+bg_color = Color(0.5312, 0.8, 0.224, 0.372549)
+expand_margin_top = 2.0
+expand_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_psboa"]
+
+[sub_resource type="Animation" id="Animation_jnp23"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Main:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_j3iwp"]
+resource_name = "expand sidebar"
+
+[sub_resource type="Animation" id="Animation_8nbyw"]
+resource_name = "hide_hot_popup"
+length = 0.3
+
+[sub_resource type="Animation" id="Animation_j3e8n"]
+resource_name = "note_popup"
+length = 1.5
+
+[sub_resource type="Animation" id="Animation_fk3oc"]
+resource_name = "start scene"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = false
+tracks/0/path = NodePath("Main:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1.93187, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(-0.0666667, 0.5),
+"transitions": PackedFloat32Array(3.86375, 1.36604),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_a2qfs"]
+_data = {
+&"RESET": SubResource("Animation_jnp23"),
+&"expand sidebar": SubResource("Animation_j3iwp"),
+&"hide_hot_popup": SubResource("Animation_8nbyw"),
+&"note_popup": SubResource("Animation_j3e8n"),
+&"start scene": SubResource("Animation_fk3oc")
+}
+
+[node name="sceen1" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_psboa")
+script = ExtResource("1_lyu4d")
+window_min_size = Vector2(440, 360)
+default_font_size = 14
+metadata/_edit_vertical_guides_ = [39.0, -39.0]
+metadata/_edit_horizontal_guides_ = [-41.0]
+
+[node name="SaveAndLoadManager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("4_c1sc0")
+data_file_name = "ngd_data.cfg"
+
+[node name="NotificationsManager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("4_drhhh")
+
+[node name="ThemeAdmin" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("3_ssao7")
+focus_style_box = ExtResource("11_c1sc0")
+notifications_background = ExtResource("8_pqek2")
+notifications_fill = ExtResource("9_m8p0e")
+preview_box = ExtResource("10_aqb72")
+settings_panel = ExtResource("10_qieth")
+highlight_close_tab_btn = ExtResource("11_pqek2")
+global_theme = ExtResource("1_psboa")
+
+[node name="Dialogs" type="Control" parent="."]
+layout_mode = 2
+anchors_preset = 0
+theme = SubResource("Theme_y65kr")
+
+[node name="Prefrences" type="Window" parent="Dialogs"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+title = "Settings"
+initial_position = 1
+size = Vector2i(380, 320)
+min_size = Vector2i(300, 200)
+keep_title_visible = true
+script = ExtResource("45_s3gi0")
+text_edit = ExtResource("5_400s5")
+
+[node name="ColorRect2" type="ColorRect" parent="Dialogs/Prefrences"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.08, 0.08, 0.08, 1)
+
+[node name="ColorRect" type="MarginContainer" parent="Dialogs/Prefrences/ColorRect2"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="VBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="SettingsTabbar" type="HBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(0, 26)
+layout_mode = 2
+theme = ExtResource("5_v6bur")
+
+[node name="GeneralTab" type="Button" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/SettingsTabbar"]
+layout_mode = 2
+size_flags_horizontal = 4
+mouse_default_cursor_shape = 2
+toggle_mode = true
+button_pressed = true
+button_group = ExtResource("6_v6bur")
+text = "General"
+
+[node name="ThemeTab" type="Button" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/SettingsTabbar"]
+layout_mode = 2
+size_flags_horizontal = 4
+mouse_default_cursor_shape = 2
+toggle_mode = true
+button_group = ExtResource("6_v6bur")
+text = "Appearance"
+
+[node name="TextEditTab" type="Button" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/SettingsTabbar"]
+layout_mode = 2
+size_flags_horizontal = 4
+mouse_default_cursor_shape = 2
+toggle_mode = true
+button_group = ExtResource("6_v6bur")
+text = "Text Editor"
+
+[node name="NotificationsTab" type="Button" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/SettingsTabbar"]
+layout_mode = 2
+size_flags_horizontal = 4
+mouse_default_cursor_shape = 2
+toggle_mode = true
+button_group = ExtResource("6_v6bur")
+text = "Notifications"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme = SubResource("Theme_pqek2")
+
+[node name="SettingsTabContainer" type="TabContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+current_tab = 1
+tabs_visible = false
+
+[node name="General" type="PanelContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer"]
+visible = false
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_g7orv")
+metadata/_tab_index = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General"]
+layout_mode = 2
+
+[node name="ActionsBar" type="PanelContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/ActionsBar"]
+layout_mode = 2
+
+[node name="ActionsLabel" type="Label" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/ActionsBar/VBoxContainer"]
+layout_mode = 2
+mouse_filter = 0
+text = "Actions Bar"
+label_settings = ExtResource("4_goswr")
+
+[node name="HorizantalActionBarBtn" type="Button" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/ActionsBar/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 4
+toggle_mode = true
+text = "Horizontal List"
+alignment = 0
+
+[node name="HideActionsBar" type="Button" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/ActionsBar/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 4
+toggle_mode = true
+button_pressed = true
+text = "Enable Actions Bar"
+alignment = 0
+
+[node name="DownBar" type="PanelContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/DownBar"]
+layout_mode = 2
+
+[node name="StatsLabel" type="Label" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/DownBar/VBoxContainer"]
+layout_mode = 2
+mouse_filter = 0
+text = "Status Bar"
+label_settings = ExtResource("4_goswr")
+
+[node name="HideStatusBar" type="Button" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/DownBar/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 4
+toggle_mode = true
+button_pressed = true
+text = "Enable Status Bar"
+alignment = 0
+
+[node name="TabBar" type="PanelContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/TabBar"]
+layout_mode = 2
+
+[node name="StatsLabel" type="Label" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/TabBar/VBoxContainer"]
+layout_mode = 2
+mouse_filter = 0
+text = "Tab Bar"
+label_settings = ExtResource("4_goswr")
+
+[node name="VerticalTab" type="Button" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/TabBar/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 4
+toggle_mode = true
+text = "Vertical Tabs"
+alignment = 0
+
+[node name="ShowAddTabBtn" type="Button" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/TabBar/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 4
+toggle_mode = true
+button_pressed = true
+text = "Show Add Tab Button"
+alignment = 0
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/TabBar/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/TabBar/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+text = "Show Close Button"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/TabBar/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="AlwaysShowCloseBtn" type="Button" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/TabBar/VBoxContainer/HBoxContainer2/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 4
+toggle_mode = true
+button_pressed = true
+button_group = ExtResource("6_pa4rj")
+text = "Always Show"
+alignment = 0
+
+[node name="OnlyCurrentCloseBtn" type="Button" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/TabBar/VBoxContainer/HBoxContainer2/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 4
+toggle_mode = true
+button_group = ExtResource("6_pa4rj")
+text = "Only Current Tab"
+alignment = 0
+
+[node name="NeverShowCloseBtn" type="Button" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/TabBar/VBoxContainer/HBoxContainer2/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 4
+toggle_mode = true
+button_group = ExtResource("6_pa4rj")
+text = "Never"
+alignment = 0
+
+[node name="Theme" type="PanelContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_g7orv")
+metadata/_tab_index = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme"]
+layout_mode = 2
+
+[node name="Colors" type="PanelContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/Colors"]
+layout_mode = 2
+
+[node name="ColorLabel" type="Label" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/Colors/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Colors"
+label_settings = ExtResource("4_goswr")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/Colors/VBoxContainer"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/Colors/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Accent Color"
+
+[node name="ColorPickerButton" type="ColorPickerButton" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/Colors/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("5_v6bur")
+text = "s"
+color = Color(0, 0, 0, 0)
+
+[node name="UseWinColors" type="Button" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/Colors/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Use Windows Accent Color"
+alignment = 0
+
+[node name="ShoseRandColor" type="Button" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/Colors/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Take Random Color"
+alignment = 0
+
+[node name="Styles" type="PanelContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/Styles"]
+layout_mode = 2
+
+[node name="ColorLabel" type="Label" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/Styles/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Styles"
+label_settings = ExtResource("4_goswr")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/Styles/VBoxContainer"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/Styles/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Corner Radius"
+
+[node name="SpinBox" type="SpinBox" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/Styles/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+max_value = 25.0
+value = 7.0
+suffix = "px"
+select_all_on_focus = true
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/Styles/VBoxContainer"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/Styles/VBoxContainer/HBoxContainer3"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Window Corner Radius"
+
+[node name="WindwCornerRadius" type="SpinBox" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/Styles/VBoxContainer/HBoxContainer3"]
+layout_mode = 2
+size_flags_horizontal = 3
+max_value = 25.0
+value = 5.0
+suffix = "px"
+select_all_on_focus = true
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/Styles/VBoxContainer"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/Styles/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Spacing Radius"
+
+[node name="Spacing" type="SpinBox" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/Styles/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+max_value = 25.0
+value = 6.0
+suffix = "px"
+select_all_on_focus = true
+
+[node name="UseWinColors" type="Button" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/Styles/VBoxContainer"]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Use Windows Accent Color"
+
+[node name="FontSize" type="PanelContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/FontSize"]
+layout_mode = 2
+
+[node name="ColorLabel" type="Label" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/FontSize/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Font Size"
+label_settings = ExtResource("4_goswr")
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/FontSize/VBoxContainer"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/FontSize/VBoxContainer/HBoxContainer3"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Program Font Size"
+
+[node name="AppFontSize" type="SpinBox" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/FontSize/VBoxContainer/HBoxContainer3"]
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = 5.0
+max_value = 50.0
+value = 12.0
+suffix = "px"
+select_all_on_focus = true
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/FontSize/VBoxContainer"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/FontSize/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Text Editor Default Font Size"
+
+[node name="TextEditFontSize" type="SpinBox" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/FontSize/VBoxContainer/HBoxContainer2"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = 5.0
+max_value = 50.0
+value = 14.0
+suffix = "px"
+select_all_on_focus = true
+
+[node name="UseWinColors" type="Button" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/FontSize/VBoxContainer"]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Use Windows Accent Color"
+
+[node name="TextEditor" type="PanelContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer"]
+visible = false
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_g7orv")
+metadata/_tab_index = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/TextEditor"]
+layout_mode = 2
+
+[node name="ActionsBar" type="PanelContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/TextEditor/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/TextEditor/VBoxContainer/ActionsBar"]
+layout_mode = 2
+
+[node name="GeneralTextEditLabel" type="Label" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/TextEditor/VBoxContainer/ActionsBar/VBoxContainer"]
+layout_mode = 2
+mouse_filter = 0
+text = "General"
+label_settings = ExtResource("4_goswr")
+
+[node name="HideLineNumber" type="Button" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/TextEditor/VBoxContainer/ActionsBar/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 4
+toggle_mode = true
+button_pressed = true
+text = "Enable Line Number"
+alignment = 0
+
+[node name="DragAndDropBtn" type="Button" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/TextEditor/VBoxContainer/ActionsBar/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 4
+toggle_mode = true
+text = "Drag And Drop Selection"
+alignment = 0
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/TextEditor/VBoxContainer/ActionsBar/VBoxContainer"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="MiniMaplabel" type="Label" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/TextEditor/VBoxContainer/ActionsBar/VBoxContainer/HBoxContainer3"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+text = "Placeholder Text"
+
+[node name="PlaceholderText" type="TextEdit" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/TextEditor/VBoxContainer/ActionsBar/VBoxContainer/HBoxContainer3"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/normal = SubResource("StyleBoxFlat_y65kr")
+theme_override_styles/focus = ExtResource("11_c1sc0")
+
+[node name="MiniMap" type="PanelContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/TextEditor/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/TextEditor/VBoxContainer/MiniMap"]
+layout_mode = 2
+
+[node name="GeneralTextEditLabel" type="Label" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/TextEditor/VBoxContainer/MiniMap/VBoxContainer"]
+layout_mode = 2
+mouse_filter = 0
+text = "Mini Map"
+label_settings = ExtResource("4_goswr")
+
+[node name="MiniMapBtn" type="Button" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/TextEditor/VBoxContainer/MiniMap/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 4
+toggle_mode = true
+text = "Mini Map"
+alignment = 0
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/TextEditor/VBoxContainer/MiniMap/VBoxContainer"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="MiniMaplabel" type="Label" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/TextEditor/VBoxContainer/MiniMap/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Mini Map With"
+
+[node name="MiniMapWith" type="SpinBox" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/TextEditor/VBoxContainer/MiniMap/VBoxContainer/HBoxContainer2"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = 20.0
+max_value = 200.0
+value = 80.0
+suffix = "px"
+select_all_on_focus = true
+
+[node name="Scrool" type="PanelContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/TextEditor/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/TextEditor/VBoxContainer/Scrool"]
+layout_mode = 2
+
+[node name="GeneralTextEditLabel" type="Label" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/TextEditor/VBoxContainer/Scrool/VBoxContainer"]
+layout_mode = 2
+mouse_filter = 0
+text = "Scrool"
+label_settings = ExtResource("4_goswr")
+
+[node name="SmoothScroolBtn" type="Button" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/TextEditor/VBoxContainer/Scrool/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 4
+toggle_mode = true
+text = "Enable Smooth Scrool"
+alignment = 0
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/TextEditor/VBoxContainer/Scrool/VBoxContainer"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="MiniMaplabel" type="Label" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/TextEditor/VBoxContainer/Scrool/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Scrool Speed"
+
+[node name="ScroolVerticalSpeed" type="SpinBox" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/TextEditor/VBoxContainer/Scrool/VBoxContainer/HBoxContainer2"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = 10.0
+max_value = 500.0
+value = 70.0
+suffix = "lines/s"
+select_all_on_focus = true
+
+[node name="Notifications" type="PanelContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer"]
+visible = false
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_g7orv")
+metadata/_tab_index = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Notifications"]
+layout_mode = 2
+
+[node name="Notifications" type="PanelContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Notifications/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Notifications/VBoxContainer/Notifications"]
+layout_mode = 2
+
+[node name="ColorLabel" type="Label" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Notifications/VBoxContainer/Notifications/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 0
+text = "Notifications"
+label_settings = ExtResource("4_goswr")
+
+[node name="DisableNotifi" type="Button" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Notifications/VBoxContainer/Notifications/VBoxContainer"]
+layout_mode = 2
+toggle_mode = true
+button_pressed = true
+text = "Enable Notifications"
+alignment = 0
+
+[node name="PreviewNotifi" type="Button" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Notifications/VBoxContainer/Notifications/VBoxContainer"]
+layout_mode = 2
+text = "Add Preview"
+alignment = 0
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Notifications/VBoxContainer/Notifications/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Notifications/VBoxContainer/Notifications/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+text = "Popup Location"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Notifications/VBoxContainer/Notifications/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="RightBottom" type="Button" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Notifications/VBoxContainer/Notifications/VBoxContainer/HBoxContainer2/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 4
+toggle_mode = true
+button_pressed = true
+button_group = ExtResource("17_qieth")
+text = "Right Buttom"
+alignment = 0
+
+[node name="RightTop" type="Button" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Notifications/VBoxContainer/Notifications/VBoxContainer/HBoxContainer2/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 4
+toggle_mode = true
+button_group = ExtResource("17_qieth")
+text = "Right Top"
+alignment = 0
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Notifications/VBoxContainer/Notifications/VBoxContainer"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Notifications/VBoxContainer/Notifications/VBoxContainer/HBoxContainer3"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Notification Speed Scale"
+
+[node name="NotifiSpeedScale" type="SpinBox" parent="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Notifications/VBoxContainer/Notifications/VBoxContainer/HBoxContainer3"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+max_value = 10.0
+step = 0.001
+value = 1.0
+select_all_on_focus = true
+
+[node name="SaveFileDialog" parent="Dialogs" instance=ExtResource("5_y65kr")]
+unique_name_in_owner = true
+title = "Save As..."
+
+[node name="OpenFileDialog" type="FileDialog" parent="Dialogs"]
+unique_name_in_owner = true
+title = "Open File(s)"
+initial_position = 2
+size = Vector2i(700, 600)
+min_size = Vector2i(300, 250)
+max_size = Vector2i(3333, 3333)
+ok_button_text = "Open"
+file_mode = 1
+access = 2
+use_native_dialog = true
+
+[node name="TabPopup" type="PopupMenu" parent="Dialogs"]
+unique_name_in_owner = true
+size = Vector2i(40, 24)
+script = ExtResource("10_g3dqg")
+
+[node name="RecicelBinConfermation" type="ConfirmationDialog" parent="Dialogs"]
+unique_name_in_owner = true
+title = "Move to Recicle bin..."
+initial_position = 1
+size = Vector2i(236, 80)
+popup_window = true
+ok_button_text = "Move"
+cancel_button_text = "  Cancel  "
+
+[node name="ReloadFileConfermation" type="ConfirmationDialog" parent="Dialogs"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+title = "Reload from disk..."
+initial_position = 1
+size = Vector2i(236, 80)
+popup_window = true
+ok_button_text = "Move"
+dialog_text = "Are you sure to move 'PATH' to recicle bin ?"
+cancel_button_text = "  Cancel  "
+
+[node name="AboutDialog" type="AcceptDialog" parent="Dialogs"]
+unique_name_in_owner = true
+title = "About"
+initial_position = 1
+size = Vector2i(356, 184)
+unresizable = true
+min_size = Vector2i(356, 184)
+ok_button_text = "   OK   "
+
+[node name="ColorRect" type="ColorRect" parent="Dialogs/AboutDialog"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = 5.0
+offset_right = -5.0
+offset_bottom = -38.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.08, 0.08, 0.08, 1)
+
+[node name="AboutTheApp" parent="Dialogs/AboutDialog/ColorRect" instance=ExtResource("12_xoyal")]
+layout_mode = 1
+offset_top = -66.5
+offset_bottom = 66.5
+
+[node name="DEAD windows" type="Control" parent="."]
+visible = false
+anchors_preset = 0
+
+[node name="TEST" type="PopupMenu" parent="DEAD windows"]
+initial_position = 1
+size = Vector2i(244, 131)
+item_count = 4
+item_0/text = "TEST 1"
+item_0/id = 0
+item_1/text = "Master GDscript"
+item_1/id = 1
+item_2/id = 2
+item_2/separator = true
+item_3/text = "Sigma boy Sigma Sigma boy"
+item_3/id = 3
+
+[node name="TabsMenuPopup" type="PopupMenu" parent="DEAD windows"]
+unique_name_in_owner = true
+
+[node name="RenameTabDialog" type="PopupPanel" parent="DEAD windows"]
+unique_name_in_owner = true
+position = Vector2i(70, 55)
+size = Vector2i(258, 35)
+theme_override_styles/panel = SubResource("StyleBoxEmpty_05g7a")
+
+[node name="rename" type="LineEdit" parent="DEAD windows/RenameTabDialog"]
+unique_name_in_owner = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 258.0
+offset_bottom = 35.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Tab Title.."
+context_menu_enabled = false
+
+[node name="DeleteAllFieldsConfirme" type="ConfirmationDialog" parent="DEAD windows"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+initial_position = 1
+size = Vector2i(190, 80)
+unresizable = true
+always_on_top = true
+popup_window = true
+min_size = Vector2i(150, 70)
+max_size = Vector2i(190, 130)
+ok_button_text = "  Delete  "
+dialog_text = "Do you want to remove all of your tabs ?"
+cancel_button_text = "  Cancel  "
+
+[node name="MD" type="Window" parent="DEAD windows"]
+unique_name_in_owner = true
+title = "List editor"
+initial_position = 1
+size = Vector2i(300, 380)
+visible = false
+script = ExtResource("3_qsoki")
+
+[node name="Control" type="Control" parent="DEAD windows/MD"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="DEAD windows/MD/Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0823529, 0.0823529, 0.0823529, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="DEAD windows/MD/Control/ColorRect"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 4
+theme_override_constants/margin_bottom = 4
+
+[node name="VBoxContainer" type="VBoxContainer" parent="DEAD windows/MD/Control/ColorRect/MarginContainer"]
+layout_mode = 2
+
+[node name="dialog" type="HBoxContainer" parent="DEAD windows/MD/Control/ColorRect/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="DEAD windows/MD/Control/ColorRect/MarginContainer/VBoxContainer/dialog"]
+layout_mode = 2
+
+[node name="add" type="Button" parent="DEAD windows/MD/Control/ColorRect/MarginContainer/VBoxContainer/dialog/VBoxContainer2"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(22, 22)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+tooltip_text = "Add item"
+mouse_default_cursor_shape = 2
+icon = ExtResource("4_g5lgf")
+expand_icon = true
+
+[node name="clear" type="Button" parent="DEAD windows/MD/Control/ColorRect/MarginContainer/VBoxContainer/dialog/VBoxContainer2"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(22, 22)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+tooltip_text = "Clear
+"
+mouse_default_cursor_shape = 2
+icon = ExtResource("14_6odnq")
+expand_icon = true
+
+[node name="copy" type="Button" parent="DEAD windows/MD/Control/ColorRect/MarginContainer/VBoxContainer/dialog/VBoxContainer2"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(22, 22)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+tooltip_text = "Copy to clipboard"
+mouse_default_cursor_shape = 2
+icon = ExtResource("17_fvjvm")
+expand_icon = true
+
+[node name="reset when close" type="Button" parent="DEAD windows/MD/Control/ColorRect/MarginContainer/VBoxContainer/dialog/VBoxContainer2"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(22, 22)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 10
+tooltip_text = "reset when close window"
+mouse_default_cursor_shape = 2
+toggle_mode = true
+button_pressed = true
+icon = ExtResource("42_kok3r")
+expand_icon = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="DEAD windows/MD/Control/ColorRect/MarginContainer/VBoxContainer/dialog"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="item input" type="TextEdit" parent="DEAD windows/MD/Control/ColorRect/MarginContainer/VBoxContainer/dialog/VBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "Numberd item content"
+caret_blink = true
+
+[node name="HSeparator" type="HSeparator" parent="DEAD windows/MD/Control/ColorRect/MarginContainer/VBoxContainer/dialog/VBoxContainer"]
+layout_mode = 2
+
+[node name="md content" type="TextEdit" parent="DEAD windows/MD/Control/ColorRect/MarginContainer/VBoxContainer/dialog/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+caret_blink = true
+
+[node name="buttons" type="HBoxContainer" parent="DEAD windows/MD/Control/ColorRect/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 8
+
+[node name="export" type="Button" parent="DEAD windows/MD/Control/ColorRect/MarginContainer/VBoxContainer/buttons"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(22, 22)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+tooltip_text = "Export to text edit "
+mouse_default_cursor_shape = 2
+text = "Export"
+expand_icon = true
+
+[node name="close" type="Button" parent="DEAD windows/MD/Control/ColorRect/MarginContainer/VBoxContainer/buttons"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(22, 22)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+tooltip_text = "Close MarkDown"
+mouse_default_cursor_shape = 2
+text = "Close
+"
+expand_icon = true
+
+[node name="SetMainColorDialog" type="PopupPanel" parent="DEAD windows"]
+unique_name_in_owner = true
+initial_position = 1
+size = Vector2i(328, 515)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="DEAD windows/SetMainColorDialog"]
+offset_left = 5.0
+offset_top = 5.0
+offset_right = 323.0
+offset_bottom = 510.0
+
+[node name="MainColorPicker" type="ColorPicker" parent="DEAD windows/SetMainColorDialog/VBoxContainer"]
+unique_name_in_owner = true
+z_index = 4096
+layout_mode = 2
+presets_visible = false
+
+[node name="HBoxContainer" type="HBoxContainer" parent="DEAD windows/SetMainColorDialog/VBoxContainer"]
+layout_mode = 2
+
+[node name="SubmitColorBtn" type="Button" parent="DEAD windows/SetMainColorDialog/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(90, 0)
+layout_mode = 2
+size_flags_horizontal = 6
+text = "Subbmit"
+
+[node name="PreviewColorBtn" type="Button" parent="DEAD windows/SetMainColorDialog/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(90, 0)
+layout_mode = 2
+size_flags_horizontal = 6
+text = "Preview
+"
+
+[node name="CancelChangeColorBtn" type="Button" parent="DEAD windows/SetMainColorDialog/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(90, 0)
+layout_mode = 2
+size_flags_horizontal = 6
+text = "Close"
+
+[node name="FontDialog" type="FileDialog" parent="DEAD windows"]
+unique_name_in_owner = true
+title = "Open a File"
+initial_position = 1
+size = Vector2i(700, 600)
+min_size = Vector2i(300, 250)
+max_size = Vector2i(3333, 3333)
+ok_button_text = "Open"
+file_mode = 0
+use_native_dialog = true
+script = ExtResource("20_h7hrv")
+
+[node name="DEAD Buttons" type="Control" parent="."]
+visible = false
+anchors_preset = 0
+
+[node name="close others" type="Button" parent="DEAD Buttons"]
+visible = false
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 0
+offset_top = -479.0
+offset_right = 25.0
+offset_bottom = -454.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+tooltip_text = "Close other  tabs"
+mouse_default_cursor_shape = 2
+icon = ExtResource("28_as0m8")
+expand_icon = true
+
+[node name="Find" type="Button" parent="DEAD Buttons"]
+visible = false
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 0
+offset_top = -479.0
+offset_right = 25.0
+offset_bottom = -454.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+tooltip_text = "Close all tabs"
+mouse_default_cursor_shape = 2
+toggle_mode = true
+icon = ExtResource("26_h7q15")
+expand_icon = true
+
+[node name="change font" type="Button" parent="DEAD Buttons"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 0
+offset_top = -479.0
+offset_right = 25.0
+offset_bottom = -454.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+tooltip_text = "Change font"
+mouse_default_cursor_shape = 2
+icon = ExtResource("11_34wh4")
+expand_icon = true
+
+[node name="markdown" type="Button" parent="DEAD Buttons"]
+visible = false
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 0
+offset_top = -479.0
+offset_right = 64.0
+offset_bottom = -454.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+tooltip_text = "Iist dialog"
+mouse_default_cursor_shape = 2
+text = "MarkDown"
+icon = ExtResource("33_tjqj4")
+expand_icon = true
+
+[node name="set time date" type="Button" parent="DEAD Buttons"]
+visible = false
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 0
+offset_top = -479.0
+offset_right = 25.0
+offset_bottom = -454.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+tooltip_text = "Paste Time and Date"
+mouse_default_cursor_shape = 2
+icon = ExtResource("15_ajmt8")
+expand_icon = true
+
+[node name="SetColorBtn" type="Button" parent="DEAD Buttons"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 0
+offset_top = -479.0
+offset_right = 25.0
+offset_bottom = -454.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+tooltip_text = "Set accent color"
+mouse_default_cursor_shape = 2
+icon = ExtResource("39_nfxfj")
+expand_icon = true
+
+[node name="ResetZoomBtn" type="Button" parent="DEAD Buttons"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 0
+offset_top = -479.0
+offset_right = 25.0
+offset_bottom = -454.0
+size_flags_horizontal = 4
+tooltip_text = "Reset Zoom"
+mouse_default_cursor_shape = 2
+icon = ExtResource("26_h7q15")
+expand_icon = true
+
+[node name="duplicate" type="Button" parent="DEAD Buttons"]
+visible = false
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 0
+offset_top = -479.0
+offset_right = 25.0
+offset_bottom = -454.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+tooltip_text = "Duplicate tap"
+mouse_default_cursor_shape = 2
+icon = ExtResource("14_4r4cf")
+expand_icon = true
+
+[node name="TabsMenuBtn" type="MenuButton" parent="DEAD Buttons"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 0
+offset_left = 44.0
+offset_top = -452.0
+offset_right = 69.0
+offset_bottom = -427.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+button_mask = 7
+keep_pressed_outside = true
+icon = ExtResource("33_yxcfq")
+flat = false
+expand_icon = true
+
+[node name="TabBar" type="TabBar" parent="DEAD Buttons"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 0
+offset_left = 55.0
+offset_top = 37.0
+offset_right = 55.0
+offset_bottom = 61.0
+size_flags_horizontal = 3
+focus_mode = 0
+theme_override_constants/h_separation = 11
+theme_override_fonts/font = ExtResource("15_xbnmn")
+current_tab = 0
+tab_close_display_policy = 1
+max_tab_width = 175
+select_with_rmb = true
+tab_count = 1
+tab_0/icon = ExtResource("31_m27yg")
+
+[node name="SaveAsBtn" type="Button" parent="DEAD Buttons"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 0
+offset_left = 11.0
+offset_top = 128.0
+offset_right = 36.0
+offset_bottom = 153.0
+size_flags_horizontal = 4
+tooltip_text = "Save As..."
+mouse_default_cursor_shape = 2
+icon = ExtResource("12_frtbm")
+expand_icon = true
+
+[node name="SaveAllBtn" type="Button" parent="DEAD Buttons"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 0
+offset_left = 11.0
+offset_top = 41.0
+offset_right = 36.0
+offset_bottom = 66.0
+size_flags_horizontal = 4
+tooltip_text = "Save all"
+mouse_default_cursor_shape = 2
+icon = ExtResource("20_skrdp")
+expand_icon = true
+
+[node name="close all" type="Button" parent="DEAD Buttons"]
+visible = false
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 0
+offset_left = 11.0
+offset_top = 193.0
+offset_right = 36.0
+offset_bottom = 218.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+tooltip_text = "Close all tabs"
+mouse_default_cursor_shape = 2
+icon = ExtResource("27_npdb6")
+expand_icon = true
+
+[node name="GotolineBtn" type="Button" parent="DEAD Buttons"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 0
+offset_left = 11.0
+offset_top = 323.0
+offset_right = 36.0
+offset_bottom = 348.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+tooltip_text = "Go To line"
+mouse_default_cursor_shape = 2
+icon = ExtResource("37_s3gi0")
+expand_icon = true
+
+[node name="SettingBtn" type="Button" parent="DEAD Buttons"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 0
+offset_left = 721.0
+offset_top = 6.0
+offset_right = 823.0
+offset_bottom = 33.0
+size_flags_horizontal = 10
+size_flags_vertical = 8
+tooltip_text = "toggle tabcontainer visiblaty"
+mouse_default_cursor_shape = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_oyw82")
+text = "Prefrences..."
+expand_icon = true
+
+[node name="AddtabBtn2" type="Button" parent="DEAD Buttons"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 0
+offset_left = 32.0
+offset_top = 34.0
+offset_right = 52.0
+offset_bottom = 54.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+theme_override_colors/icon_hover_pressed_color = Color(0.96875, 0.96875, 0.96875, 1)
+theme_override_colors/icon_hover_color = Color(0.833333, 0.833333, 0.833333, 1)
+theme_override_colors/icon_pressed_color = Color(0.958333, 0.958333, 0.958333, 1)
+theme_override_colors/icon_normal_color = Color(0.807292, 0.807292, 0.807292, 1)
+theme_override_styles/focus = SubResource("StyleBoxEmpty_s3gi0")
+theme_override_styles/hover = SubResource("StyleBoxFlat_4jiic")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ihnqg")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_7wqxj")
+icon = ExtResource("14_etbxo")
+expand_icon = true
+
+[node name="Main" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.07, 0.07, 0.07, 1)
+
+[node name="MainMarginContainer" type="MarginContainer" parent="Main"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MainVBox" type="VBoxContainer" parent="Main/MainMarginContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="MenuBar" type="HBoxContainer" parent="Main/MainMarginContainer/MainVBox"]
+layout_mode = 2
+size_flags_vertical = 4
+script = ExtResource("3_qnex0")
+
+[node name="FileMenu" type="MenuButton" parent="Main/MainMarginContainer/MainVBox/MenuBar"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+keep_pressed_outside = true
+text = "File"
+expand_icon = true
+switch_on_hover = true
+
+[node name="EditMenu" type="MenuButton" parent="Main/MainMarginContainer/MainVBox/MenuBar"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+keep_pressed_outside = true
+text = "Edit"
+expand_icon = true
+switch_on_hover = true
+
+[node name="ViewMenu" type="MenuButton" parent="Main/MainMarginContainer/MainVBox/MenuBar"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+keep_pressed_outside = true
+text = "View"
+alignment = 0
+expand_icon = true
+switch_on_hover = true
+
+[node name="AboutMenu" type="MenuButton" parent="Main/MainMarginContainer/MainVBox/MenuBar"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+keep_pressed_outside = true
+text = "Help
+"
+alignment = 0
+expand_icon = true
+switch_on_hover = true
+
+[node name="VSeparator4" type="Control" parent="Main/MainMarginContainer/MainVBox/MenuBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+
+[node name="TabsListBtn" type="MenuButton" parent="Main/MainMarginContainer/MainVBox/MenuBar"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(22, 22)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+tooltip_text = "Focus Mode"
+mouse_default_cursor_shape = 2
+shortcut = SubResource("Shortcut_fdfnw")
+shortcut_in_tooltip = false
+icon = ExtResource("30_0nfjd")
+expand_icon = true
+switch_on_hover = true
+script = ExtResource("31_ssao7")
+
+[node name="Editor" type="VBoxContainer" parent="Main/MainMarginContainer/MainVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="VBoxContainer" type="BoxContainer" parent="Main/MainMarginContainer/MainVBox/Editor"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+vertical = true
+
+[node name="TabbarAdvence" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer" instance=ExtResource("38_s3gi0")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 25)
+layout_mode = 2
+
+[node name="AddtabBtn" type="Button" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TabbarAdvence"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(15, 15)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+theme = ExtResource("1_psboa")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_s3gi0")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_c1sc0")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_y65kr")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_xooj8")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_wjdvn")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_ome2n")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_oe8oa")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_drhhh")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_qieth")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_pqek2")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_m8p0e")
+icon = ExtResource("14_etbxo")
+flat = true
+alignment = 2
+expand_icon = true
+
+[node name="TopContainer" type="BoxContainer" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="ActbarHiderPref" type="PanelContainer" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_pa4rj")
+
+[node name="ActionsBar" type="PanelContainer" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref"]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("12_sum6y")
+
+[node name="ActionBarBoxContainer" type="FlowContainer" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/h_separation = 2
+theme_override_constants/v_separation = 2
+vertical = true
+
+[node name="New" type="Button" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+tooltip_text = "New File"
+mouse_default_cursor_shape = 2
+icon = ExtResource("25_s3gi0")
+expand_icon = true
+
+[node name="OpenBtn" type="Button" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+size_flags_horizontal = 4
+tooltip_text = "Open"
+mouse_default_cursor_shape = 2
+icon = ExtResource("25_etbxo")
+expand_icon = true
+
+[node name="SaveBtn" type="Button" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+size_flags_horizontal = 4
+tooltip_text = "Save"
+mouse_default_cursor_shape = 2
+icon = ExtResource("26_etbxo")
+expand_icon = true
+
+[node name="close tab" type="Button" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+tooltip_text = "Close tab"
+mouse_default_cursor_shape = 2
+icon = ExtResource("26_s3gi0")
+expand_icon = true
+
+[node name="RenameBtn" type="Button" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+tooltip_text = "Rename Tab"
+mouse_default_cursor_shape = 2
+icon = ExtResource("38_npdb6")
+expand_icon = true
+
+[node name="GOTOBtn" type="Button" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+tooltip_text = "Rename Tab"
+mouse_default_cursor_shape = 2
+icon = ExtResource("37_s3gi0")
+expand_icon = true
+
+[node name="hsep4" type="HSeparator" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer" groups=["hsep"]]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 3
+
+[node name="vsep4" type="VSeparator" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer" groups=["vsep"]]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="CutBtn" type="Button" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+tooltip_text = "Cut"
+mouse_default_cursor_shape = 2
+icon = ExtResource("35_s3gi0")
+expand_icon = true
+
+[node name="CopyBtn" type="Button" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+tooltip_text = "Copy"
+mouse_default_cursor_shape = 2
+icon = ExtResource("36_npdb6")
+expand_icon = true
+
+[node name="PasteBtn" type="Button" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+tooltip_text = "Paste"
+mouse_default_cursor_shape = 2
+icon = ExtResource("37_oyw82")
+expand_icon = true
+
+[node name="hsep2" type="HSeparator" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer" groups=["hsep"]]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 3
+
+[node name="vsep2" type="VSeparator" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer" groups=["vsep"]]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="UndoBtn" type="Button" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+size_flags_horizontal = 4
+tooltip_text = "Undo"
+mouse_default_cursor_shape = 2
+icon = ExtResource("34_s3gi0")
+expand_icon = true
+
+[node name="RedoBtn" type="Button" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+size_flags_horizontal = 4
+tooltip_text = "Redo"
+mouse_default_cursor_shape = 2
+icon = ExtResource("35_npdb6")
+expand_icon = true
+
+[node name="hsep3" type="HSeparator" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer" groups=["hsep"]]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 3
+
+[node name="vsep3" type="VSeparator" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer" groups=["vsep"]]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="ZoomInBtn" type="Button" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+size_flags_horizontal = 4
+tooltip_text = "Zoom In"
+mouse_default_cursor_shape = 2
+shortcut = SubResource("Shortcut_j7cxx")
+shortcut_feedback = false
+shortcut_in_tooltip = false
+icon = ExtResource("22_6kxrk")
+expand_icon = true
+
+[node name="ZoomOutBtn" type="Button" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+size_flags_horizontal = 4
+tooltip_text = "Zoom Out"
+mouse_default_cursor_shape = 2
+shortcut = SubResource("Shortcut_fdfnw")
+shortcut_feedback = false
+shortcut_in_tooltip = false
+icon = ExtResource("23_etbxo")
+expand_icon = true
+
+[node name="FocusModeBtn" type="Button" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+tooltip_text = "Focus Mode"
+mouse_default_cursor_shape = 2
+toggle_mode = true
+shortcut = SubResource("Shortcut_fdfnw")
+shortcut_feedback = false
+shortcut_in_tooltip = false
+icon = ExtResource("42_goswr")
+expand_icon = true
+
+[node name="AboutBtn2" type="Button" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+size_flags_horizontal = 4
+tooltip_text = "Zoom Out"
+mouse_default_cursor_shape = 2
+shortcut = SubResource("Shortcut_fdfnw")
+icon = ExtResource("42_2enpq")
+expand_icon = true
+
+[node name="Control" type="Control" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="ToggleTabCont" type="Button" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer"]
+modulate = Color(0.932292, 0.432156, 0.432156, 1)
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 8
+tooltip_text = "toggle tabcontainer visiblaty(debug)"
+mouse_default_cursor_shape = 2
+toggle_mode = true
+icon = ExtResource("29_5ifis")
+flat = true
+expand_icon = true
+
+[node name="Showdatafile" type="Button" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer"]
+modulate = Color(0.932292, 0.432156, 0.432156, 1)
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 8
+tooltip_text = "show data folder(debug)"
+mouse_default_cursor_shape = 2
+toggle_mode = true
+icon = ExtResource("56_y65kr")
+flat = true
+expand_icon = true
+
+[node name="hsep5" type="HSeparator" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer" groups=["hsep"]]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 3
+
+[node name="vsep5" type="VSeparator" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer" groups=["vsep"]]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="PrefrencesBtn" type="Button" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+tooltip_text = "Settings"
+mouse_default_cursor_shape = 2
+icon = ExtResource("41_7wqxj")
+expand_icon = true
+
+[node name="PreviewActionsBar" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar" instance=ExtResource("48_0nfjd")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="Control" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="WorkContainer" type="VBoxContainer" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/VBoxContainer2/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="TabContainer" type="TabContainer" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/VBoxContainer2/HBoxContainer/WorkContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+tabs_visible = false
+tabs_rearrange_group = 0
+tab_focus_mode = 1
+script = ExtResource("37_gj637")
+
+[node name="MarginContainer" type="MarginContainer" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/VBoxContainer2/HBoxContainer"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="NotificationsPanel" type="PanelContainer" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/VBoxContainer2/HBoxContainer/MarginContainer"]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+size_flags_horizontal = 8
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_aqb72")
+
+[node name="NotificationsBox" type="VBoxContainer" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/VBoxContainer2/HBoxContainer/MarginContainer/NotificationsPanel"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+script = ExtResource("47_g7orv")
+
+[node name="NotificationsPlace" type="Control" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/VBoxContainer2/HBoxContainer/MarginContainer/NotificationsPanel/NotificationsBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+
+[node name="NotifiPreview" parent="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/VBoxContainer2/HBoxContainer/MarginContainer/NotificationsPanel" instance=ExtResource("48_0nfjd")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+
+[node name="StatsbarHiderPref" type="PanelContainer" parent="Main/MainMarginContainer/MainVBox/Editor"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxEmpty_b7yuq")
+
+[node name="StatusBar" type="PanelContainer" parent="Main/MainMarginContainer/MainVBox/Editor/StatsbarHiderPref"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Main/MainMarginContainer/MainVBox/Editor/StatsbarHiderPref/StatusBar"]
+layout_mode = 2
+theme_override_constants/margin_left = 3
+theme_override_constants/margin_top = 2
+theme_override_constants/margin_right = 3
+theme_override_constants/margin_bottom = 2
+
+[node name="DownBar" type="HBoxContainer" parent="Main/MainMarginContainer/MainVBox/Editor/StatsbarHiderPref/StatusBar/MarginContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+script = ExtResource("29_f37by")
+
+[node name="CharactersLabel" type="Label" parent="Main/MainMarginContainer/MainVBox/Editor/StatsbarHiderPref/StatusBar/MarginContainer/DownBar"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 1
+text = "characters "
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VSeparator3" type="VSeparator" parent="Main/MainMarginContainer/MainVBox/Editor/StatsbarHiderPref/StatusBar/MarginContainer/DownBar"]
+layout_mode = 2
+
+[node name="SelectedCharas" type="Label" parent="Main/MainMarginContainer/MainVBox/Editor/StatsbarHiderPref/StatusBar/MarginContainer/DownBar"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 1
+mouse_filter = 0
+theme_override_styles/normal = SubResource("StyleBoxFlat_g7orv")
+text = "(selected)"
+vertical_alignment = 1
+
+[node name="Lines" type="Label" parent="Main/MainMarginContainer/MainVBox/Editor/StatsbarHiderPref/StatusBar/MarginContainer/DownBar"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 1
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxEmpty_psboa")
+text = "lines"
+
+[node name="LineAndColumn" type="Label" parent="Main/MainMarginContainer/MainVBox/Editor/StatsbarHiderPref/StatusBar/MarginContainer/DownBar"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 1
+text = "2     :     5"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AppName" type="Label" parent="Main/MainMarginContainer/MainVBox/Editor/StatsbarHiderPref/StatusBar/MarginContainer/DownBar"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 1
+mouse_filter = 1
+theme_override_fonts/font = ExtResource("15_xbnmn")
+text = "app name"
+vertical_alignment = 1
+
+[node name="PreviewStatsBar" parent="Main/MainMarginContainer/MainVBox/Editor/StatsbarHiderPref/StatusBar" instance=ExtResource("48_0nfjd")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+unique_name_in_owner = true
+libraries = {
+&"": SubResource("AnimationLibrary_a2qfs")
+}
+
+[node name="IdleEnergySaver" type="Node" parent="."]
+script = ExtResource("37_syh6k")
+idle_sleep_msec = 100000
+
+[connection signal="close_requested" from="Dialogs/Prefrences" to="Dialogs/Prefrences" method="_on_close_requested"]
+[connection signal="pressed" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/SettingsTabbar/GeneralTab" to="Dialogs/Prefrences" method="_on_general_tab_pressed"]
+[connection signal="pressed" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/SettingsTabbar/ThemeTab" to="Dialogs/Prefrences" method="_on_theme_tab_pressed"]
+[connection signal="pressed" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/SettingsTabbar/TextEditTab" to="Dialogs/Prefrences" method="_on_text_edit_tab_pressed"]
+[connection signal="pressed" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/SettingsTabbar/NotificationsTab" to="Dialogs/Prefrences" method="_on_notifications_tab_pressed"]
+[connection signal="mouse_entered" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/ActionsBar/VBoxContainer/ActionsLabel" to="Dialogs/Prefrences" method="_on_actions_label_mouse_entered"]
+[connection signal="mouse_exited" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/ActionsBar/VBoxContainer/ActionsLabel" to="Dialogs/Prefrences" method="_on_actions_label_mouse_exited"]
+[connection signal="toggled" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/ActionsBar/VBoxContainer/HorizantalActionBarBtn" to="Dialogs/Prefrences" method="_on_check_box_toggled"]
+[connection signal="toggled" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/ActionsBar/VBoxContainer/HideActionsBar" to="Dialogs/Prefrences" method="_on_hide_actions_bar_toggled"]
+[connection signal="mouse_entered" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/DownBar/VBoxContainer/StatsLabel" to="Dialogs/Prefrences" method="_on_stats_label_mouse_entered"]
+[connection signal="mouse_exited" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/DownBar/VBoxContainer/StatsLabel" to="Dialogs/Prefrences" method="_on_stats_label_mouse_exited"]
+[connection signal="toggled" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/DownBar/VBoxContainer/HideStatusBar" to="Dialogs/Prefrences" method="_on_hide_status_bar_toggled"]
+[connection signal="toggled" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/TabBar/VBoxContainer/VerticalTab" to="Dialogs/Prefrences" method="_on_vertical_tab_toggled"]
+[connection signal="toggled" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/TabBar/VBoxContainer/ShowAddTabBtn" to="Dialogs/Prefrences" method="_on_show_add_tab_btn_toggled"]
+[connection signal="pressed" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/TabBar/VBoxContainer/HBoxContainer2/VBoxContainer/AlwaysShowCloseBtn" to="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TabbarAdvence" method="_on_always_show_close_btn_pressed"]
+[connection signal="pressed" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/TabBar/VBoxContainer/HBoxContainer2/VBoxContainer/OnlyCurrentCloseBtn" to="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TabbarAdvence" method="_on_only_current_close_btn_pressed"]
+[connection signal="pressed" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/General/VBoxContainer/TabBar/VBoxContainer/HBoxContainer2/VBoxContainer/NeverShowCloseBtn" to="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TabbarAdvence" method="_on_never_show_close_btn_pressed"]
+[connection signal="popup_closed" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/Colors/VBoxContainer/HBoxContainer/ColorPickerButton" to="Dialogs/Prefrences" method="_on_color_picker_button_popup_closed"]
+[connection signal="pressed" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/Colors/VBoxContainer/UseWinColors" to="Dialogs/Prefrences" method="_on_use_win_colors_pressed"]
+[connection signal="pressed" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/Colors/VBoxContainer/ShoseRandColor" to="Dialogs/Prefrences" method="_on_shose_rand_color_pressed"]
+[connection signal="value_changed" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/Styles/VBoxContainer/HBoxContainer/SpinBox" to="Dialogs/Prefrences" method="_on_spin_box_value_changed"]
+[connection signal="value_changed" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/Styles/VBoxContainer/HBoxContainer3/WindwCornerRadius" to="Dialogs/Prefrences" method="_on_windw_corner_radius_value_changed"]
+[connection signal="value_changed" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/Styles/VBoxContainer/HBoxContainer2/Spacing" to="Dialogs/Prefrences" method="_on_spacing_value_changed"]
+[connection signal="pressed" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/Styles/VBoxContainer/UseWinColors" to="Dialogs/Prefrences" method="_on_use_win_colors_pressed"]
+[connection signal="value_changed" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/FontSize/VBoxContainer/HBoxContainer3/AppFontSize" to="Dialogs/Prefrences" method="_on_app_font_size_value_changed"]
+[connection signal="pressed" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Theme/VBoxContainer/FontSize/VBoxContainer/UseWinColors" to="Dialogs/Prefrences" method="_on_use_win_colors_pressed"]
+[connection signal="mouse_entered" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Notifications/VBoxContainer/Notifications/VBoxContainer/ColorLabel" to="Dialogs/Prefrences" method="_on_color_label_mouse_entered"]
+[connection signal="mouse_exited" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Notifications/VBoxContainer/Notifications/VBoxContainer/ColorLabel" to="Dialogs/Prefrences" method="_on_color_label_mouse_exited"]
+[connection signal="toggled" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Notifications/VBoxContainer/Notifications/VBoxContainer/DisableNotifi" to="Dialogs/Prefrences" method="_on_disable_notifi_toggled"]
+[connection signal="pressed" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Notifications/VBoxContainer/Notifications/VBoxContainer/PreviewNotifi" to="Dialogs/Prefrences" method="_on_preview_notifi_pressed"]
+[connection signal="pressed" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Notifications/VBoxContainer/Notifications/VBoxContainer/HBoxContainer2/VBoxContainer/RightBottom" to="Dialogs/Prefrences" method="_on_right_bottom_pressed"]
+[connection signal="pressed" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Notifications/VBoxContainer/Notifications/VBoxContainer/HBoxContainer2/VBoxContainer/RightTop" to="Dialogs/Prefrences" method="_on_right_top_pressed"]
+[connection signal="value_changed" from="Dialogs/Prefrences/ColorRect2/ColorRect/VBoxContainer/HBoxContainer/ScrollContainer/SettingsTabContainer/Notifications/VBoxContainer/Notifications/VBoxContainer/HBoxContainer3/NotifiSpeedScale" to="Dialogs/Prefrences" method="_on_notifi_speed_scale_value_changed"]
+[connection signal="file_selected" from="Dialogs/SaveFileDialog" to="." method="Save_file_dialog_selected"]
+[connection signal="files_selected" from="Dialogs/OpenFileDialog" to="." method="Open_file_dialog_selected"]
+[connection signal="about_to_popup" from="Dialogs/TabPopup" to="Dialogs/TabPopup" method="_on_about_to_popup"]
+[connection signal="popup_hide" from="Dialogs/TabPopup" to="Dialogs/TabPopup" method="_on_popup_hide"]
+[connection signal="about_to_popup" from="Dialogs/RecicelBinConfermation" to="." method="_on_recicel_bin_confermation_about_to_popup"]
+[connection signal="confirmed" from="Dialogs/RecicelBinConfermation" to="." method="_on_recicel_bin_confirmed"]
+[connection signal="about_to_popup" from="Dialogs/ReloadFileConfermation" to="." method="_on_reload_file_confermation_about_to_popup"]
+[connection signal="confirmed" from="Dialogs/ReloadFileConfermation" to="." method="_on_reload_file_confirmed"]
+[connection signal="focus_exited" from="DEAD windows/RenameTabDialog" to="." method="_on_rename_tab_focus_exited"]
+[connection signal="text_submitted" from="DEAD windows/RenameTabDialog/rename" to="." method="_on_rename_text_submitted"]
+[connection signal="confirmed" from="DEAD windows/DeleteAllFieldsConfirme" to="." method="_on_delete_all_fields_confirme_confirmed"]
+[connection signal="about_to_popup" from="DEAD windows/MD" to="DEAD windows/MD" method="_on_about_to_popup"]
+[connection signal="close_requested" from="DEAD windows/MD" to="DEAD windows/MD" method="_on_close_requested"]
+[connection signal="pressed" from="DEAD windows/MD/Control/ColorRect/MarginContainer/VBoxContainer/dialog/VBoxContainer2/add" to="DEAD windows/MD" method="_on_add_pressed"]
+[connection signal="pressed" from="DEAD windows/MD/Control/ColorRect/MarginContainer/VBoxContainer/dialog/VBoxContainer2/clear" to="DEAD windows/MD" method="_on_clear_pressed"]
+[connection signal="pressed" from="DEAD windows/MD/Control/ColorRect/MarginContainer/VBoxContainer/dialog/VBoxContainer2/copy" to="DEAD windows/MD" method="_on_copy_pressed"]
+[connection signal="text_changed" from="DEAD windows/MD/Control/ColorRect/MarginContainer/VBoxContainer/dialog/VBoxContainer/md content" to="DEAD windows/MD" method="_on_md_content_text_changed"]
+[connection signal="pressed" from="DEAD windows/MD/Control/ColorRect/MarginContainer/VBoxContainer/buttons/export" to="DEAD windows/MD" method="_on_export_pressed"]
+[connection signal="pressed" from="DEAD windows/MD/Control/ColorRect/MarginContainer/VBoxContainer/buttons/close" to="DEAD windows/MD" method="_on_cancel_pressed"]
+[connection signal="pressed" from="DEAD windows/SetMainColorDialog/VBoxContainer/HBoxContainer/SubmitColorBtn" to="." method="_on_submit_color_btn_pressed"]
+[connection signal="pressed" from="DEAD windows/SetMainColorDialog/VBoxContainer/HBoxContainer/PreviewColorBtn" to="." method="_on_preview_color_btn_pressed"]
+[connection signal="pressed" from="DEAD windows/SetMainColorDialog/VBoxContainer/HBoxContainer/CancelChangeColorBtn" to="." method="_on_cancel_change_color_btn_pressed"]
+[connection signal="close_requested" from="DEAD windows/FontDialog" to="DEAD windows/FontDialog" method="_on_close_requested"]
+[connection signal="confirmed" from="DEAD windows/FontDialog" to="." method="_on_font_dialog_confirmed"]
+[connection signal="file_selected" from="DEAD windows/FontDialog" to="DEAD windows/FontDialog" method="_on_file_selected"]
+[connection signal="pressed" from="DEAD Buttons/close others" to="." method="_on_close_others_pressed"]
+[connection signal="toggled" from="DEAD Buttons/Find" to="." method="_on_find_dia_toggled"]
+[connection signal="pressed" from="DEAD Buttons/change font" to="DEAD windows/FontDialog" method="_on_button_pressed"]
+[connection signal="pressed" from="DEAD Buttons/markdown" to="." method="_on_markdown_pressed"]
+[connection signal="pressed" from="DEAD Buttons/set time date" to="." method="_on_set_time_date_pressed"]
+[connection signal="pressed" from="DEAD Buttons/SetColorBtn" to="." method="_on_set_color_btn_pressed"]
+[connection signal="pressed" from="DEAD Buttons/duplicate" to="." method="_on_duplicate_pressed"]
+[connection signal="pressed" from="DEAD Buttons/TabsMenuBtn" to="." method="_on_tabs_menu_btn_pressed"]
+[connection signal="active_tab_rearranged" from="DEAD Buttons/TabBar" to="." method="_on_tab_bar_active_tab_rearranged"]
+[connection signal="tab_changed" from="DEAD Buttons/TabBar" to="." method="_on_tab_bar_tab_changed"]
+[connection signal="tab_close_pressed" from="DEAD Buttons/TabBar" to="." method="_on_tab_bar_tab_close_pressed"]
+[connection signal="tab_hovered" from="DEAD Buttons/TabBar" to="." method="_on_tab_bar_tab_hovered"]
+[connection signal="tab_rmb_clicked" from="DEAD Buttons/TabBar" to="." method="_on_tab_bar_tab_rmb_clicked"]
+[connection signal="tab_selected" from="DEAD Buttons/TabBar" to="." method="_on_tab_bar_tab_selected"]
+[connection signal="pressed" from="DEAD Buttons/SaveAsBtn" to="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar" method="_on_save_as_btn_pressed"]
+[connection signal="pressed" from="DEAD Buttons/SaveAllBtn" to="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar" method="_on_save_all_btn_pressed"]
+[connection signal="pressed" from="DEAD Buttons/close all" to="." method="_on_delete_all_pressed"]
+[connection signal="pressed" from="DEAD Buttons/GotolineBtn" to="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar" method="_on_gotoline_btn_pressed"]
+[connection signal="pressed" from="DEAD Buttons/SettingBtn" to="Dialogs/Prefrences" method="_on_setting_btn_pressed"]
+[connection signal="pressed" from="DEAD Buttons/AddtabBtn2" to="." method="_on_addtab_btn_pressed"]
+[connection signal="about_to_popup" from="Main/MainMarginContainer/MainVBox/MenuBar/EditMenu" to="." method="_on_edit_menu_about_to_popup"]
+[connection signal="pressed" from="Main/MainMarginContainer/MainVBox/MenuBar/TabsListBtn" to="Main/MainMarginContainer/MainVBox/MenuBar/TabsListBtn" method="_on_pressed"]
+[connection signal="tab_added" from="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TabbarAdvence" to="." method="_on_tabbar_advence_tab_added"]
+[connection signal="tab_closed" from="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TabbarAdvence" to="." method="_on_tabbar_advence_tab_closed"]
+[connection signal="pressed" from="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TabbarAdvence/AddtabBtn" to="." method="_on_addtab_btn_pressed"]
+[connection signal="pressed" from="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer/New" to="." method="_on_new_pressed"]
+[connection signal="pressed" from="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer/OpenBtn" to="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar" method="_on_open_btn_pressed"]
+[connection signal="pressed" from="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer/SaveBtn" to="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar" method="_on_save_btn_pressed"]
+[connection signal="pressed" from="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer/close tab" to="." method="_on_close_tab_pressed"]
+[connection signal="pressed" from="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer/RenameBtn" to="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar" method="_on_rename_btn_pressed"]
+[connection signal="pressed" from="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer/GOTOBtn" to="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar" method="_on_goto_btn_pressed"]
+[connection signal="pressed" from="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer/CutBtn" to="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar" method="_on_cut_btn_pressed"]
+[connection signal="pressed" from="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer/CopyBtn" to="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar" method="_on_copy_btn_pressed"]
+[connection signal="pressed" from="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer/PasteBtn" to="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar" method="_on_paste_btn_pressed"]
+[connection signal="pressed" from="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer/UndoBtn" to="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar" method="_on_undo_btn_pressed"]
+[connection signal="pressed" from="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer/RedoBtn" to="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar" method="_on_redo_btn_pressed"]
+[connection signal="pressed" from="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer/ZoomInBtn" to="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar" method="_on_zoom_in_btn_pressed"]
+[connection signal="pressed" from="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer/ZoomOutBtn" to="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar" method="_on_zoom_out_btn_pressed"]
+[connection signal="toggled" from="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer/FocusModeBtn" to="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar" method="_on_focus_mode_btn_toggled"]
+[connection signal="pressed" from="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer/AboutBtn2" to="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar" method="_on_about_btn_2_pressed"]
+[connection signal="toggled" from="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer/ToggleTabCont" to="." method="_on_toggle_tab_cont_toggled"]
+[connection signal="pressed" from="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer/Showdatafile" to="SaveAndLoadManager" method="_on_showdatafile_pressed"]
+[connection signal="pressed" from="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar/ActionBarBoxContainer/PrefrencesBtn" to="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/ActbarHiderPref/ActionsBar" method="_on_prefrences_btn_pressed"]
+[connection signal="tab_changed" from="Main/MainMarginContainer/MainVBox/Editor/VBoxContainer/TopContainer/VBoxContainer2/HBoxContainer/WorkContainer/TabContainer" to="." method="_on_tab_container_tab_changed"]
+[connection signal="gui_input" from="Main/MainMarginContainer/MainVBox/Editor/StatsbarHiderPref/StatusBar/MarginContainer/DownBar/CharactersLabel" to="Main/MainMarginContainer/MainVBox/Editor/StatsbarHiderPref/StatusBar/MarginContainer/DownBar" method="_on_charecters_gui_input"]
+[connection signal="gui_input" from="Main/MainMarginContainer/MainVBox/Editor/StatsbarHiderPref/StatusBar/MarginContainer/DownBar/SelectedCharas" to="Main/MainMarginContainer/MainVBox/Editor/StatsbarHiderPref/StatusBar/MarginContainer/DownBar" method="_on_selected_col_gui_input"]
+[connection signal="gui_input" from="Main/MainMarginContainer/MainVBox/Editor/StatsbarHiderPref/StatusBar/MarginContainer/DownBar/Lines" to="Main/MainMarginContainer/MainVBox/Editor/StatsbarHiderPref/StatusBar/MarginContainer/DownBar" method="_on_lines_gui_input"]
+[connection signal="gui_input" from="Main/MainMarginContainer/MainVBox/Editor/StatsbarHiderPref/StatusBar/MarginContainer/DownBar/LineAndColumn" to="Main/MainMarginContainer/MainVBox/Editor/StatsbarHiderPref/StatusBar/MarginContainer/DownBar" method="_on_line_and_column_gui_input"]
+[connection signal="gui_input" from="Main/MainMarginContainer/MainVBox/Editor/StatsbarHiderPref/StatusBar/MarginContainer/DownBar/AppName" to="Main/MainMarginContainer/MainVBox/Editor/StatsbarHiderPref/StatusBar/MarginContainer/DownBar" method="_on_app_name_gui_input"]
+[connection signal="animation_finished" from="AnimationPlayer" to="DEAD windows/FontDialog" method="_on_animation_player_animation_finished"]
+[connection signal="animation_started" from="AnimationPlayer" to="." method="_on_animation_player_animation_started"]

@@ -1,0 +1,230 @@
+[gd_scene load_steps=10 format=3 uid="uid://bfltlytg2hhd5"]
+
+[ext_resource type="Theme" uid="uid://dfhpxxmacjg7q" path="res://Asset/Resorce/Themes/NPPTheme.tres" id="1_0xht1"]
+[ext_resource type="Script" uid="uid://88x2uumoxglw" path="res://Scripts/file_info_dialog.gd" id="2_2q2dy"]
+[ext_resource type="Texture2D" uid="uid://do47ai7nog0tw" path="res://Asset/Icons/x.png" id="3_h4353"]
+[ext_resource type="LabelSettings" uid="uid://cqw6ignn6ysjv" path="res://Asset/Resorce/FileInfoSettings.tres" id="4_0xht1"]
+[ext_resource type="Texture2D" uid="uid://c1giwcqyw4x6d" path="res://Asset/Icons/square-pen (1).png" id="4_2q2dy"]
+[ext_resource type="Texture2D" uid="uid://5rpxi7omn5i" path="res://Asset/Icons/copy.png" id="5_xyumv"]
+[ext_resource type="Texture2D" uid="uid://dyf3nxsf2picm" path="res://Asset/Icons/folder-up.png" id="6_xyumv"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_f8stk"]
+content_margin_left = 6.0
+content_margin_top = 6.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+bg_color = Color(0.109375, 0.109375, 0.109375, 1)
+border_color = Color(0.152941, 0.152941, 0.152941, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="LabelSettings" id="LabelSettings_e0rc6"]
+font_size = 12
+font_color = Color(0.689453, 0.689453, 0.689453, 1)
+
+[node name="FileInfoDialog" type="AcceptDialog"]
+title = "About File"
+position = Vector2i(0, 36)
+size = Vector2i(333, 413)
+visible = true
+theme = ExtResource("1_0xht1")
+ok_button_text = "Close"
+script = ExtResource("2_2q2dy")
+
+[node name="Info" type="TabContainer" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 100)
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 5.0
+offset_top = 5.0
+offset_right = 328.0
+offset_bottom = 375.0
+grow_horizontal = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_f8stk")
+current_tab = 0
+tabs_visible = false
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Info"]
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="Label" type="Label" parent="Info/VBoxContainer"]
+layout_mode = 2
+text = "File name"
+label_settings = ExtResource("4_0xht1")
+
+[node name="NameLabel" type="RichTextLabel" parent="Info/VBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 25)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+tooltip_text = "FIle Name"
+focus_mode = 2
+bbcode_enabled = true
+text = "File Name"
+fit_content = true
+scroll_active = false
+vertical_alignment = 1
+selection_enabled = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Info/VBoxContainer"]
+visible = false
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="Rename" type="Button" parent="Info/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+icon = ExtResource("4_2q2dy")
+expand_icon = true
+
+[node name="HSeparator3" type="HSeparator" parent="Info/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="Info/VBoxContainer"]
+layout_mode = 2
+text = "Path"
+label_settings = ExtResource("4_0xht1")
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Info/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="PathLabel" type="RichTextLabel" parent="Info/VBoxContainer/HBoxContainer2"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 25)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+tooltip_text = "File Path"
+focus_mode = 2
+bbcode_enabled = true
+text = "Path"
+fit_content = true
+scroll_active = false
+vertical_alignment = 1
+selection_enabled = true
+
+[node name="CopyPath" type="Button" parent="Info/VBoxContainer/HBoxContainer2"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+tooltip_text = "Show In File Explorer"
+mouse_default_cursor_shape = 2
+icon = ExtResource("5_xyumv")
+expand_icon = true
+
+[node name="ShowPath" type="Button" parent="Info/VBoxContainer/HBoxContainer2"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+tooltip_text = "Show In File Explorer"
+mouse_default_cursor_shape = 2
+icon = ExtResource("6_xyumv")
+expand_icon = true
+
+[node name="HSeparator2" type="HSeparator" parent="Info/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label3" type="Label" parent="Info/VBoxContainer"]
+visible = false
+layout_mode = 2
+text = "File name"
+label_settings = ExtResource("4_0xht1")
+
+[node name="DirLabel" type="RichTextLabel" parent="Info/VBoxContainer"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(0, 25)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+tooltip_text = "File Directory Path"
+focus_mode = 2
+bbcode_enabled = true
+text = "Modified Time"
+fit_content = true
+scroll_active = false
+vertical_alignment = 1
+selection_enabled = true
+
+[node name="HSeparator" type="HSeparator" parent="Info/VBoxContainer"]
+visible = false
+layout_mode = 2
+
+[node name="Label4" type="Label" parent="Info/VBoxContainer"]
+layout_mode = 2
+text = "Size"
+label_settings = ExtResource("4_0xht1")
+
+[node name="SizeLabel" type="RichTextLabel" parent="Info/VBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 25)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+tooltip_text = "File Size"
+focus_mode = 2
+bbcode_enabled = true
+text = "Size"
+fit_content = true
+scroll_active = false
+vertical_alignment = 1
+selection_enabled = true
+
+[node name="Label" type="Label" parent="Info"]
+visible = false
+layout_mode = 2
+text = "This tab doesn't have an existed path."
+label_settings = SubResource("LabelSettings_e0rc6")
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_tab_index = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+visible = false
+offset_left = 5.0
+offset_top = 5.0
+offset_right = 328.0
+offset_bottom = 375.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+size_flags_vertical = 1
+text = "File Info"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CloseFileInfo" type="Button" parent="VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(22, 22)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+icon = ExtResource("3_h4353")
+flat = true
+expand_icon = true
+
+[connection signal="pressed" from="Info/VBoxContainer/HBoxContainer/Rename" to="." method="_on_rename_pressed"]
+[connection signal="pressed" from="Info/VBoxContainer/HBoxContainer2/CopyPath" to="." method="_on_copy_path_pressed"]
+[connection signal="pressed" from="Info/VBoxContainer/HBoxContainer2/ShowPath" to="." method="_on_show_path_pressed"]
+[connection signal="pressed" from="VBoxContainer/HBoxContainer/CloseFileInfo" to="." method="_on_close_file_info_pressed"]
